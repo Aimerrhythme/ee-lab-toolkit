@@ -103,7 +103,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取 ETTh1/ETTm1 CSV，按时间顺序划分训练/验证/测试、只用训练集统计量做标准化，切出「输入窗→预测窗」样本并画油温—负荷对照图，避免学生踩"未来信息泄露"的坑。
   - 参考：https://github.com/zhouhaoyi/ETDataset · https://arxiv.org/abs/2012.07436
 
-- [todo] soc-coulomb-baseline | 库仑计数 SOC 基线与误差注入演示 | SOC, 安时积分, 传感器偏置, 锂电池
+- [done] soc-coulomb-baseline | 库仑计数 SOC 基线与误差注入演示 | SOC, 安时积分, 传感器偏置, 锂电池
   - 课堂角度：对公开电池工况电流做安时积分得到 SOC 曲线，人为注入初值误差与电流偏置并画误差漂移，作为任何数据驱动 SOC 模型都要比较的基线。
   - 参考：https://data.mendeley.com/datasets/b5mj79w5w9/2
 

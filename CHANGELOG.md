@@ -5,6 +5,7 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-11-29 Tool `soc-coulomb-baseline`: trapezoid ampere-hour SOC baseline on a synthetic 1 Hz battery-current profile with injected initial-SOC error and current-sensor bias, error drift vs theory and a two-panel figure, in Python (numpy/matplotlib) and base MATLAB.
 
 - 2026-11-28 Tool `ett-window-loader`: load ETT-format CSV (synthetic sample, no real data), chronological train/val/test split, TRAIN-only z-score scaling, input-window -> forecast-window samples that never cross split boundaries, oil temperature vs load figure and a no-leakage pytest, in Python (numpy/matplotlib) and base MATLAB.
 - Tool `nilm-window-prep`: bin aggregate and appliance power to a regular grid, linearly fill short interior gaps only, and cut odd-length windows (window of aggregate -> midpoint appliance power) skipping windows touching unfilled gaps, with CSV export and a two-panel figure, in Python (numpy/matplotlib) and base MATLAB.
