@@ -107,7 +107,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：对公开电池工况电流做安时积分得到 SOC 曲线，人为注入初值误差与电流偏置并画误差漂移，作为任何数据驱动 SOC 模型都要比较的基线。
   - 参考：https://data.mendeley.com/datasets/b5mj79w5w9/2
 
-- [todo] cwru-segment-loader | CWRU 轴承数据读取、分段与标签整理 | CWRU, 振动, 数据集划分, 分段
+- [done] cwru-segment-loader | CWRU 轴承数据读取、分段与标签整理 | CWRU, 振动, 数据集划分, 分段
   - 课堂角度：批量读取 .mat 振动文件，按固定点数切段并整理成「故障类型/直径/载荷」标签表，按工况分层划分，给包络谱特征与 1D-CNN 实验共用同一份数据接口。
   - 参考：https://engineering.case.edu/bearingdatacenter
 
