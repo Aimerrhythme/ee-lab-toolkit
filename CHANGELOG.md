@@ -5,6 +5,8 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-12-01 Tool `pinball-coverage-eval`: per-quantile pinball loss, observed frequency vs nominal tau (calibration error), outer-interval coverage and mean width, quantile-crossing rate on a synthetic over-confident hourly forecast CSV, with an interval/reliability figure and pytest, in Python (numpy/matplotlib) and base MATLAB.
+
 - 2026-11-30 Tool `cwru-segment-loader`: read CWRU-style `.mat` vibration files (synthetic sample, no real data), fixed-length overlapping segments, fault/diameter/load label table from a manifest, class-stratified file-level train/val/test split (loads 0-1/2/3 HP) vs a segment-level split for leakage contrast, CSV export, a per-class waveform figure and pytest, in Python (numpy/scipy/matplotlib) and base MATLAB.
 
 - 2026-11-29 Tool `soc-coulomb-baseline`: trapezoid ampere-hour SOC baseline on a synthetic 1 Hz battery-current profile with injected initial-SOC error and current-sensor bias, error drift vs theory and a two-panel figure, in Python (numpy/matplotlib) and base MATLAB.

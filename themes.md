@@ -111,7 +111,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：批量读取 .mat 振动文件，按固定点数切段并整理成「故障类型/直径/载荷」标签表，按工况分层划分，给包络谱特征与 1D-CNN 实验共用同一份数据接口。
   - 参考：https://engineering.case.edu/bearingdatacenter
 
-- [todo] pinball-coverage-eval | 概率预测评估台：Pinball Loss 与区间覆盖率 | 概率预测, 分位数, Pinball Loss, 可靠性图
+- [done] pinball-coverage-eval | 概率预测评估台：Pinball Loss 与区间覆盖率 | 概率预测, 分位数, Pinball Loss, 可靠性图
   - 课堂角度：输入多分位数预测结果，输出各分位 Pinball Loss、预测区间覆盖率与平均宽度，并画可靠性图，让学生会"评价"概率预测而不仅是做出来。
   - 参考：https://doi.org/10.1016/j.ijforecast.2016.02.001
 
