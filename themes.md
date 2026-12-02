@@ -115,7 +115,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：输入多分位数预测结果，输出各分位 Pinball Loss、预测区间覆盖率与平均宽度，并画可靠性图，让学生会"评价"概率预测而不仅是做出来。
   - 参考：https://doi.org/10.1016/j.ijforecast.2016.02.001
 
-- [todo] pd-signal-features | 局放高频信号去噪与峰值特征提取 | 局部放电, 小波去噪, 峰值统计, 特征工程
+- [done] pd-signal-features | 局放高频信号去噪与峰值特征提取 | 局部放电, 小波去噪, 峰值统计, 特征工程
   - 课堂角度：对架空线高频电压信号做高通/小波去噪，统计峰值数量、幅值、宽度与相位分布，导出特征表并画去噪前后对比图，作为局放分类实验的预处理环节。
   - 参考：https://www.kaggle.com/c/vsb-power-line-fault-detection
 

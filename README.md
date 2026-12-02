@@ -95,6 +95,7 @@ python tools/<slug>/examples/run_demo.py
 | [soc-coulomb-baseline](./tools/soc-coulomb-baseline/) | done | 库仑计数 SOC 基线与误差注入演示：对电池电流做梯形安时积分得到 SOC，人为注入初值偏差与电流偏置并画出误差漂移，输出与理论漂移对照 (coulomb-counting SOC baseline with error injection) |
 | [cwru-segment-loader](./tools/cwru-segment-loader/) | done | CWRU 轴承数据读取、分段与标签整理：读取 CWRU 风格 .mat 振动文件，按固定点数切段（可重叠），由 manifest 整理故障类型/直径/载荷标签表，并按文件、分类别分层做 train/val/test 划分以避免重叠片段泄露 (CWRU-style segmenting, label table and leak-free file-level split) |
 | [pinball-coverage-eval](./tools/pinball-coverage-eval/) | done | 概率预测评估台：对多分位预测输出各分位 Pinball Loss、观测频率与校准误差、最外侧区间覆盖率与平均宽度、分位交叉比例，并画区间图和可靠性图 (pinball loss, interval coverage and reliability for quantile forecasts) |
+| [pd-signal-features](./tools/pd-signal-features/) | done | 局放高频信号去噪与峰值特征提取：对含工频、噪声和局放样脉冲的合成电压信号做 FFT 高通和 Haar 小波软阈值去噪，统计脉冲数、幅值、极性、宽度与工频相位分布，导出特征表并画去噪前后对比图 (PD signal denoising and pulse features) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 
