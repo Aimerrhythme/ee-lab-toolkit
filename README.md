@@ -96,6 +96,7 @@ python tools/<slug>/examples/run_demo.py
 | [cwru-segment-loader](./tools/cwru-segment-loader/) | done | CWRU 轴承数据读取、分段与标签整理：读取 CWRU 风格 .mat 振动文件，按固定点数切段（可重叠），由 manifest 整理故障类型/直径/载荷标签表，并按文件、分类别分层做 train/val/test 划分以避免重叠片段泄露 (CWRU-style segmenting, label table and leak-free file-level split) |
 | [pinball-coverage-eval](./tools/pinball-coverage-eval/) | done | 概率预测评估台：对多分位预测输出各分位 Pinball Loss、观测频率与校准误差、最外侧区间覆盖率与平均宽度、分位交叉比例，并画区间图和可靠性图 (pinball loss, interval coverage and reliability for quantile forecasts) |
 | [pd-signal-features](./tools/pd-signal-features/) | done | 局放高频信号去噪与峰值特征提取：对含工频、噪声和局放样脉冲的合成电压信号做 FFT 高通和 Haar 小波软阈值去噪，统计脉冲数、幅值、极性、宽度与工频相位分布，导出特征表并画去噪前后对比图 (PD signal denoising and pulse features) |
+| [dc-motor-sim-dataset](./tools/dc-motor-sim-dataset/) | done | 直流电机阶跃仿真数据生成器（带噪声）：按电枢回路与机械方程用 RK4 生成电压阶跃（可加负载转矩阶跃）下的电流/转速，叠加可调高斯测量噪声并导出 CSV，供最小二乘/SINDy 辨识实验使用 (noisy DC motor step-response dataset for system identification) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

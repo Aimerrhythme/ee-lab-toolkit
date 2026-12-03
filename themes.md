@@ -119,6 +119,6 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：对架空线高频电压信号做高通/小波去噪，统计峰值数量、幅值、宽度与相位分布，导出特征表并画去噪前后对比图，作为局放分类实验的预处理环节。
   - 参考：https://www.kaggle.com/c/vsb-power-line-fault-detection
 
-- [todo] dc-motor-sim-dataset | 直流电机阶跃仿真数据生成器（带噪声） | 直流电机, 仿真, 数据生成, 系统辨识
+- [done] dc-motor-sim-dataset | 直流电机阶跃仿真数据生成器（带噪声） | 直流电机, 仿真, 数据生成, 系统辨识
   - 课堂角度：按电枢回路与机械方程用 ODE 求解生成电流/转速数据，可调参数、采样率与测量噪声，导出 CSV 供 SINDy/最小二乘辨识实验使用，同时复习电机方程。
   - 参考：https://github.com/dynamicslab/pysindy · https://arxiv.org/abs/2111.08481
