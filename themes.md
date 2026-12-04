@@ -122,3 +122,27 @@ Format: `- [status] slug | Chinese title | keywords`
 - [done] dc-motor-sim-dataset | 直流电机阶跃仿真数据生成器（带噪声） | 直流电机, 仿真, 数据生成, 系统辨识
   - 课堂角度：按电枢回路与机械方程用 ODE 求解生成电流/转速数据，可调参数、采样率与测量噪声，导出 CSV 供 SINDy/最小二乘辨识实验使用，同时复习电机方程。
   - 参考：https://github.com/dynamicslab/pysindy · https://arxiv.org/abs/2111.08481
+
+- [todo] load-lag-calendar-features | 负荷时序滞后与日历特征构造器 | 滞后特征, 日历特征, 节假日, 负荷预测
+  - 课堂角度：一键生成 t-1/t-24/t-168 滞后、滑动均值、小时/星期/节假日编码，导出训练矩阵，供 TCN/LSTM/XGBoost 负荷预测实验共用，并讲解数据泄漏的避免方法。
+  - 参考：https://arxiv.org/abs/1803.01271 · https://github.com/locuslab/TCN
+
+- [todo] shap-plot-helper | 树模型 SHAP 解释出图小工具 | SHAP, XGBoost, 可解释性, 出图
+  - 课堂角度：读入训练好的树模型与特征表，输出蜂群图、依赖图和单样本瀑布图并统一中文标注，学生只需关心"图怎么读"。
+  - 参考：https://github.com/shap/shap · https://arxiv.org/abs/1705.07874
+
+- [todo] pid-step-metrics-objective | PID 阶跃性能指标计算与优化目标封装 | PID, 超调量, 调节时间, ITAE, 贝叶斯优化
+  - 课堂角度：给定传递函数与 Kp/Ki/Kd，计算超调量、上升/调节时间、IAE/ITAE，并封装成可直接交给优化器的目标函数，衔接 pid-step-compare 与贝叶斯优化整定主题。
+  - 参考：https://github.com/python-control/python-control · https://github.com/bayesian-optimization/BayesianOptimization
+
+- [todo] ashrae-meter-weather-loader | ASHRAE 建筑电表与天气数据加载合并脚本 | 建筑能耗, 数据合并, 缺失值, 对数变换
+  - 课堂角度：完成 train/building/weather 三表合并、时区与缺失处理、log1p 变换和内存压缩，产出可直接建模的数据表，练习真实数据清洗流程。
+  - 参考：https://www.kaggle.com/c/ashrae-energy-prediction
+
+- [todo] gpr-kernel-playground | 高斯过程核函数与置信带演示台 | 高斯过程, 核函数, RBF, 置信区间
+  - 课堂角度：在一维光伏功率玩具数据上切换 RBF/周期/白噪声核与长度尺度，实时观察均值曲线和置信带变化，帮学生建立"核=先验假设"的直觉。
+  - 参考：https://scikit-learn.org/stable/modules/gaussian_process.html · https://gaussianprocess.org/gpml/
+
+- [todo] pvlib-poa-baseline | pvlib 倾斜面辐照与理论出力基线计算 | pvlib, 太阳位置, 倾斜面辐照, 光伏基线
+  - 课堂角度：输入经纬度、倾角与方位角，计算太阳位置、晴空辐照、倾斜面辐照（POA）与简化功率，作为光伏物理基线或残差学习的输入。
+  - 参考：https://github.com/pvlib/pvlib-python · https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/clearsky.html
