@@ -16,6 +16,9 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
       - name: Collect and run tool tests
+        # Root conftest.py gives each tool its own copy of duplicated example
+        # modules (make_data.py and similar), so this single pytest process
+        # matches running each tool's tests on their own.
         run: |
           if ls tools/*/tests/test_*.py 1>/dev/null 2>&1; then
             pytest -q

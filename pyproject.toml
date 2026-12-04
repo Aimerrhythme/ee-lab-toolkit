@@ -18,5 +18,6 @@ dependencies = [
 dev = ["pytest>=7.0", "ruff>=0.1"]
 
 [tool.pytest.ini_options]
-testpaths = ["tools"]
+# tools: each lab tool. tests: repo-root checks, including example-module isolation.
+testpaths = ["tools", "tests"]
 python_files = ["test_*.py"]
