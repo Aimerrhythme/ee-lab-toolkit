@@ -123,7 +123,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：按电枢回路与机械方程用 ODE 求解生成电流/转速数据，可调参数、采样率与测量噪声，导出 CSV 供 SINDy/最小二乘辨识实验使用，同时复习电机方程。
   - 参考：https://github.com/dynamicslab/pysindy · https://arxiv.org/abs/2111.08481
 
-- [todo] load-lag-calendar-features | 负荷时序滞后与日历特征构造器 | 滞后特征, 日历特征, 节假日, 负荷预测
+- [done] load-lag-calendar-features | 负荷时序滞后与日历特征构造器 | 滞后特征, 日历特征, 节假日, 负荷预测
   - 课堂角度：一键生成 t-1/t-24/t-168 滞后、滑动均值、小时/星期/节假日编码，导出训练矩阵，供 TCN/LSTM/XGBoost 负荷预测实验共用，并讲解数据泄漏的避免方法。
   - 参考：https://arxiv.org/abs/1803.01271 · https://github.com/locuslab/TCN
 

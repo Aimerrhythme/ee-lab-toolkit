@@ -97,6 +97,7 @@ python tools/<slug>/examples/run_demo.py
 | [pinball-coverage-eval](./tools/pinball-coverage-eval/) | done | 概率预测评估台：对多分位预测输出各分位 Pinball Loss、观测频率与校准误差、最外侧区间覆盖率与平均宽度、分位交叉比例，并画区间图和可靠性图 (pinball loss, interval coverage and reliability for quantile forecasts) |
 | [pd-signal-features](./tools/pd-signal-features/) | done | 局放高频信号去噪与峰值特征提取：对含工频、噪声和局放样脉冲的合成电压信号做 FFT 高通和 Haar 小波软阈值去噪，统计脉冲数、幅值、极性、宽度与工频相位分布，导出特征表并画去噪前后对比图 (PD signal denoising and pulse features) |
 | [dc-motor-sim-dataset](./tools/dc-motor-sim-dataset/) | done | 直流电机阶跃仿真数据生成器（带噪声）：按电枢回路与机械方程用 RK4 生成电压阶跃（可加负载转矩阶跃）下的电流/转速，叠加可调高斯测量噪声并导出 CSV，供最小二乘/SINDy 辨识实验使用 (noisy DC motor step-response dataset for system identification) |
+| [load-lag-calendar-features](./tools/load-lag-calendar-features/) | done | 负荷时序滞后与日历特征构造器：由逐小时负荷生成 t-1/t-24/t-168 滞后、只含过去的滑动均值，以及小时/星期/月份/周末/节假日/调休和正余弦编码，丢掉预热行以免插补泄露，导出训练矩阵 (hourly load lags, trailing means, and calendar encodings) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

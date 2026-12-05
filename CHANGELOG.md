@@ -5,6 +5,8 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-12-05 Tool `load-lag-calendar-features`: build an hourly load training matrix with lags (default t-1/t-24/t-168), trailing rolling means that exclude the current hour, and hour/weekday/month/weekend/holiday/makeup encodings plus sin/cos terms (built-in 2026 PRC holiday calendar, optional override CSV), dropping warmup rows instead of imputing them, with a two-panel figure and pytest, in Python (numpy/matplotlib) and base MATLAB.
+
 - 2026-12-03 Tool `dc-motor-sim-dataset`: fixed-step RK4 simulation of a DC motor (armature circuit + mechanics) under a voltage step and optional load-torque step, sampled at a chosen rate with adjustable Gaussian measurement noise on current and speed, CSV export (clean and measured columns) and a two-panel figure, with pytest, in Python (numpy/matplotlib) and base MATLAB.
 
 - 2026-12-02 Tool `pd-signal-features`: FFT high-pass and hand-written Haar soft-threshold wavelet denoise of a synthetic 500 kHz line-voltage signal, MAD-threshold pulse grouping with per-pulse amplitude, polarity, width and 50 Hz phase, phase histogram, feature-table CSV export and a before/after figure, with pytest, in Python (numpy/matplotlib) and base MATLAB.
