@@ -1,0 +1,8 @@
+name,label_zh
+irradiance,辐照度(W/m²)
+temp_air,气温(°C)
+cloud_cover,云量(0-1)
+hour,时刻(时)
+humidity,相对湿度(%)
+wind_speed,风速(m/s)
+y,光伏出力(kW)

@@ -127,7 +127,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：一键生成 t-1/t-24/t-168 滞后、滑动均值、小时/星期/节假日编码，导出训练矩阵，供 TCN/LSTM/XGBoost 负荷预测实验共用，并讲解数据泄漏的避免方法。
   - 参考：https://arxiv.org/abs/1803.01271 · https://github.com/locuslab/TCN
 
-- [todo] shap-plot-helper | 树模型 SHAP 解释出图小工具 | SHAP, XGBoost, 可解释性, 出图
+- [done] shap-plot-helper | 树模型 SHAP 解释出图小工具 | SHAP, XGBoost, 可解释性, 出图
   - 课堂角度：读入训练好的树模型与特征表，输出蜂群图、依赖图和单样本瀑布图并统一中文标注，学生只需关心"图怎么读"。
   - 参考：https://github.com/shap/shap · https://arxiv.org/abs/1705.07874
 
