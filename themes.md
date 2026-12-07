@@ -131,7 +131,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读入训练好的树模型与特征表，输出蜂群图、依赖图和单样本瀑布图并统一中文标注，学生只需关心"图怎么读"。
   - 参考：https://github.com/shap/shap · https://arxiv.org/abs/1705.07874
 
-- [todo] pid-step-metrics-objective | PID 阶跃性能指标计算与优化目标封装 | PID, 超调量, 调节时间, ITAE, 贝叶斯优化
+- [done] pid-step-metrics-objective | PID 阶跃性能指标计算与优化目标封装 | PID, 超调量, 调节时间, ITAE, 贝叶斯优化
   - 课堂角度：给定传递函数与 Kp/Ki/Kd，计算超调量、上升/调节时间、IAE/ITAE，并封装成可直接交给优化器的目标函数，衔接 pid-step-compare 与贝叶斯优化整定主题。
   - 参考：https://github.com/python-control/python-control · https://github.com/bayesian-optimization/BayesianOptimization
 

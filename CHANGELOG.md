@@ -5,6 +5,8 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-12-07 Tool `pid-step-metrics-objective`: overshoot, 10–90 rise time, settling time, steady-state error, and trapezoidal IAE/ISE/ITAE on the same filtered-PID RK4 loop as `pid-step-compare`, wrapped as a finite scalar (IAE, ISE, ITAE, or a weighted mix; unstable responses return a penalty) for a regular grid search and a classroom GP-EI Bayesian search (Halton start, optional Python `bayesian-optimization` backend), with a synthetic `1/(s+1)^3` demo and pytest, in Python (numpy/matplotlib) and base MATLAB.
+
 - 2026-12-06 Tool `shap-plot-helper`: train a tree regressor (XGBoost if present, else sklearn GradientBoosting; MATLAB `fitrensemble`), compute interventional Shapley values against a background sample (exact subset enumeration or permutation sampling, optional `shap.TreeExplainer` cross-check) and draw beeswarm, dependence and single-sample waterfall figures with Chinese labels and graceful font fallback, on a synthetic PV feature table, with pytest (shap tests skip cleanly), in Python (numpy/matplotlib/scikit-learn) and MATLAB.
 
 - 2026-12-05 Tool `load-lag-calendar-features`: build an hourly load training matrix with lags (default t-1/t-24/t-168), trailing rolling means that exclude the current hour, and hour/weekday/month/weekend/holiday/makeup encodings plus sin/cos terms (built-in 2026 PRC holiday calendar, optional override CSV), dropping warmup rows instead of imputing them, with a two-panel figure and pytest, in Python (numpy/matplotlib) and base MATLAB.
