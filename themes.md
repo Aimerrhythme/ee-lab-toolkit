@@ -135,7 +135,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：给定传递函数与 Kp/Ki/Kd，计算超调量、上升/调节时间、IAE/ITAE，并封装成可直接交给优化器的目标函数，衔接 pid-step-compare 与贝叶斯优化整定主题。
   - 参考：https://github.com/python-control/python-control · https://github.com/bayesian-optimization/BayesianOptimization
 
-- [todo] ashrae-meter-weather-loader | ASHRAE 建筑电表与天气数据加载合并脚本 | 建筑能耗, 数据合并, 缺失值, 对数变换
+- [done] ashrae-meter-weather-loader | ASHRAE 建筑电表与天气数据加载合并脚本 | 建筑能耗, 数据合并, 缺失值, 对数变换
   - 课堂角度：完成 train/building/weather 三表合并、时区与缺失处理、log1p 变换和内存压缩，产出可直接建模的数据表，练习真实数据清洗流程。
   - 参考：https://www.kaggle.com/c/ashrae-energy-prediction
 

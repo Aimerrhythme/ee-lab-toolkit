@@ -100,6 +100,7 @@ python tools/<slug>/examples/run_demo.py
 | [load-lag-calendar-features](./tools/load-lag-calendar-features/) | done | 负荷时序滞后与日历特征构造器：由逐小时负荷生成 t-1/t-24/t-168 滞后、只含过去的滑动均值，以及小时/星期/月份/周末/节假日/调休和正余弦编码，丢掉预热行以免插补泄露，导出训练矩阵 (hourly load lags, trailing means, and calendar encodings) |
 | [shap-plot-helper](./tools/shap-plot-helper/) | done | 树模型 SHAP 解释出图小工具：对训练好的树回归模型计算干预式 Shapley 值（自带精确/排列采样算法，装了 shap 则可用 TreeExplainer），输出统一中文标注的蜂群图、依赖图和单样本瀑布图 (Shapley explanation plots for tree models) |
 | [pid-step-metrics-objective](./tools/pid-step-metrics-objective/) | done | PID 阶跃性能指标与优化目标：在与 pid-step-compare 相同的滤波 PID 闭环上计算超调、上升/调节时间、稳态误差和 IAE/ISE/ITAE，并收成可交给网格搜索或贝叶斯优化的标量目标 (step metrics and a scalar ITAE objective) |
+| [ashrae-meter-weather-loader](./tools/ashrae-meter-weather-loader/) | done | ASHRAE 建筑电表与天气数据加载合并脚本：按 building_id 合并建筑元数据，把天气 UTC 时间戳按站点偏移平移到本地时间后与电表行连接，短缺口线性插值、长缺口用站点中位数并加缺失标志，加 log1p 目标，并给出内存压缩估计 (ASHRAE meter/building/weather merge with timezone alignment and gap filling) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 
