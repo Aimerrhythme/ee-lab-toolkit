@@ -101,6 +101,7 @@ python tools/<slug>/examples/run_demo.py
 | [shap-plot-helper](./tools/shap-plot-helper/) | done | 树模型 SHAP 解释出图小工具：对训练好的树回归模型计算干预式 Shapley 值（自带精确/排列采样算法，装了 shap 则可用 TreeExplainer），输出统一中文标注的蜂群图、依赖图和单样本瀑布图 (Shapley explanation plots for tree models) |
 | [pid-step-metrics-objective](./tools/pid-step-metrics-objective/) | done | PID 阶跃性能指标与优化目标：在与 pid-step-compare 相同的滤波 PID 闭环上计算超调、上升/调节时间、稳态误差和 IAE/ISE/ITAE，并收成可交给网格搜索或贝叶斯优化的标量目标 (step metrics and a scalar ITAE objective) |
 | [ashrae-meter-weather-loader](./tools/ashrae-meter-weather-loader/) | done | ASHRAE 建筑电表与天气数据加载合并脚本：按 building_id 合并建筑元数据，把天气 UTC 时间戳按站点偏移平移到本地时间后与电表行连接，短缺口线性插值、长缺口用站点中位数并加缺失标志，加 log1p 目标，并给出内存压缩估计 (ASHRAE meter/building/weather merge with timezone alignment and gap filling) |
+| [gpr-kernel-playground](./tools/gpr-kernel-playground/) | done | 高斯过程核函数与置信带演示台：在合成两日光伏功率上切换 RBF、周期核、白噪声和局部周期核，用手写 Cholesky 后验比较均值、95% 置信带、对数边缘似然、测试 RMSE 与覆盖率 (GP kernel playground: mean, 95% band and marginal likelihood) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

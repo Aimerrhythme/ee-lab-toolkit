@@ -5,6 +5,8 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-12-09 Tool `gpr-kernel-playground`: hand-written RBF, periodic, white and RBF×periodic kernels with a Cholesky GP posterior (mean, latent and noisy std, 95% band, log marginal likelihood) on a synthetic two-day PV series, length-scale and kernel comparison with test RMSE and interval coverage, optional scikit-learn cross-check, in Python (numpy/matplotlib) and base MATLAB.
+
 - 2026-12-08 Tool `ashrae-meter-weather-loader`: merge ASHRAE-format `train` / `building_metadata` / `weather_train` CSVs — building metadata by `building_id`, weather shifted from UTC to site local time with the constant rank-1 per-site offsets and joined on (site, local hour), weather gaps on each site's hourly grid (linear interpolation for interior gaps <= 3 h, otherwise site/global median; precip -1 = missing) with `was_missing_*` flags, `year_built`/`floor_count` median fill, `meter_reading_log1p`, and a documented in-memory compression estimate (smallest signed int, float32, categorical `primary_use`), with a synthetic 3-site / 6-building / 504-row sample, two-panel figure and pytest, in Python (numpy/matplotlib) and base MATLAB.
 
 - 2026-12-07 Tool `pid-step-metrics-objective`: overshoot, 10–90 rise time, settling time, steady-state error, and trapezoidal IAE/ISE/ITAE on the same filtered-PID RK4 loop as `pid-step-compare`, wrapped as a finite scalar (IAE, ISE, ITAE, or a weighted mix; unstable responses return a penalty) for a regular grid search and a classroom GP-EI Bayesian search (Halton start, optional Python `bayesian-optimization` backend), with a synthetic `1/(s+1)^3` demo and pytest, in Python (numpy/matplotlib) and base MATLAB.

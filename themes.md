@@ -139,7 +139,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：完成 train/building/weather 三表合并、时区与缺失处理、log1p 变换和内存压缩，产出可直接建模的数据表，练习真实数据清洗流程。
   - 参考：https://www.kaggle.com/c/ashrae-energy-prediction
 
-- [todo] gpr-kernel-playground | 高斯过程核函数与置信带演示台 | 高斯过程, 核函数, RBF, 置信区间
+- [done] gpr-kernel-playground | 高斯过程核函数与置信带演示台 | 高斯过程, 核函数, RBF, 置信区间
   - 课堂角度：在一维光伏功率玩具数据上切换 RBF/周期/白噪声核与长度尺度，实时观察均值曲线和置信带变化，帮学生建立"核=先验假设"的直觉。
   - 参考：https://scikit-learn.org/stable/modules/gaussian_process.html · https://gaussianprocess.org/gpml/
 
