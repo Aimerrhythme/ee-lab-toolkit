@@ -143,6 +143,6 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：在一维光伏功率玩具数据上切换 RBF/周期/白噪声核与长度尺度，实时观察均值曲线和置信带变化，帮学生建立"核=先验假设"的直觉。
   - 参考：https://scikit-learn.org/stable/modules/gaussian_process.html · https://gaussianprocess.org/gpml/
 
-- [todo] pvlib-poa-baseline | pvlib 倾斜面辐照与理论出力基线计算 | pvlib, 太阳位置, 倾斜面辐照, 光伏基线
+- [done] pvlib-poa-baseline | pvlib 倾斜面辐照与理论出力基线计算 | pvlib, 太阳位置, 倾斜面辐照, 光伏基线
   - 课堂角度：输入经纬度、倾角与方位角，计算太阳位置、晴空辐照、倾斜面辐照（POA）与简化功率，作为光伏物理基线或残差学习的输入。
   - 参考：https://github.com/pvlib/pvlib-python · https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/clearsky.html

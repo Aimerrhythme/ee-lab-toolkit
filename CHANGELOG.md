@@ -5,6 +5,8 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-12-10 Tool `pvlib-poa-baseline`: NOAA solar position (equation of time, declination, zenith, azimuth from north, refraction), Kasten–Young airmass, Spencer extraterrestrial DNI, Ineichen/Perez clear-sky GHI/DNI/DHI, Hay–Davies or isotropic POA (beam, sky, ground), Sandia open-rack cell temperature, and the PVWatts v5 DC equation on a synthetic June/December day. The builtin chain does not import pvlib; `engine="pvlib"` and `compare_with_pvlib` are optional and the pvlib tests skip when it is absent. Python (numpy/matplotlib) and base MATLAB.
+
 - 2026-12-09 Tool `gpr-kernel-playground`: hand-written RBF, periodic, white and RBF×periodic kernels with a Cholesky GP posterior (mean, latent and noisy std, 95% band, log marginal likelihood) on a synthetic two-day PV series, length-scale and kernel comparison with test RMSE and interval coverage, optional scikit-learn cross-check, in Python (numpy/matplotlib) and base MATLAB.
 
 - 2026-12-08 Tool `ashrae-meter-weather-loader`: merge ASHRAE-format `train` / `building_metadata` / `weather_train` CSVs — building metadata by `building_id`, weather shifted from UTC to site local time with the constant rank-1 per-site offsets and joined on (site, local hour), weather gaps on each site's hourly grid (linear interpolation for interior gaps <= 3 h, otherwise site/global median; precip -1 = missing) with `was_missing_*` flags, `year_built`/`floor_count` median fill, `meter_reading_log1p`, and a documented in-memory compression estimate (smallest signed int, float32, categorical `primary_use`), with a synthetic 3-site / 6-building / 504-row sample, two-panel figure and pytest, in Python (numpy/matplotlib) and base MATLAB.
@@ -57,3 +59,6 @@ All notable tools and breaking changes are listed here.
 - Tool `pid-step-compare`: compare PID step responses on a simple plant and report rise time, overshoot, settling time, and steady-state error in Python and base MATLAB.
 - Tool `load-csv-plot`: clean a timestamped load CSV (missing values, spike flags, optional daily mean) and save a standard figure in Python and MATLAB.
 - Repository scaffold, dual-runtime conventions, and theme queue for daily tools.
+
+### Fixed
+- Root `pytest -q` drops a cached `make_data` module before each test module is imported, so tools that still `import make_data` no longer bind another tool's generator. New tests keep loading that file under a unique module name.
