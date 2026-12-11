@@ -146,3 +146,29 @@ Format: `- [status] slug | Chinese title | keywords`
 - [done] pvlib-poa-baseline | pvlib 倾斜面辐照与理论出力基线计算 | pvlib, 太阳位置, 倾斜面辐照, 光伏基线
   - 课堂角度：输入经纬度、倾角与方位角，计算太阳位置、晴空辐照、倾斜面辐照（POA）与简化功率，作为光伏物理基线或残差学习的输入。
   - 参考：https://github.com/pvlib/pvlib-python · https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/clearsky.html
+
+## 2026-12-11 补货（对接教辅短文 todo 的数据准备/评估工具）
+
+- [todo] mcsa-sideband-spectrum | 定子电流频谱与断条边频标注工具 | MCSA, 频谱, 转差率, 边频
+  - 课堂角度：读取 MCSA 断条数据 CSV，由转速估算转差率 s，对定子电流做 FFT 并在 (1±2s)f 处标注边频，输出健康与断条频谱对比图和边频幅值表，作为断条分类实验的特征来源。
+  - 参考：https://github.com/lias-laboratory/mcsa-dc · https://doi.org/10.3390/s22239494
+
+- [todo] tsa-feature-table-baseline | 暂态稳定特征表加载与基线分类评估 | 暂态稳定, 特征表, 混淆矩阵, 基线
+  - 课堂角度：加载 39 节点暂态稳定特征表，检查稳定/不稳定样本比例、做标准化与分层划分，跑逻辑回归/决策树基线并输出混淆矩阵与漏判（不稳定判成稳定）统计，强调漏判代价。
+  - 参考：https://zenodo.org/records/7350829
+
+- [todo] arc-event-window-labeler | 电弧事件标注解析与波形切窗工具 | 电弧故障, 标注, 滑动窗口, 波形
+  - 课堂角度：解析 IAED 的事件时间戳文件（start/load/arc/extinction/end），把电压电流波形按固定窗切分并打上"正常/燃弧"标签，画燃弧前后波形对比图，给电弧检测实验准备样本。
+  - 参考：https://github.com/inteverdata/IAED · https://ieee-dataport.org/documents/intever-public-database-arcing-event-detection-iaed
+
+- [todo] steel-power-factor-eda | 工业负荷功率因数与负荷类型探索分析 | 功率因数, 无功, 负荷类型, EDA
+  - 课堂角度：读取钢厂用电 CSV，按负荷类型与工作日/周末画有功—无功散点和功率因数箱线图，输出各类别样本量与特征统计表，让学生建模前先看懂数据。
+  - 参考：https://archive.ics.uci.edu/dataset/851/steel%2Bindustry%2Benergy%2Bconsumption
+
+- [todo] scada-normal-behavior-residual | SCADA 正常行为模型残差与异常评分台 | SCADA, 残差, 异常评分, 阈值
+  - 课堂角度：读取 CARE 数据集中一个子数据集，只用标注的正常训练段拟合简单正常行为模型，计算预测/重构残差并按阈值生成告警，输出残差曲线与事件标注对照图，为 CARE 评分做准备。
+  - 参考：https://zenodo.org/records/15846963 · https://github.com/aefdi/EnergyFaultDetector
+
+- [todo] pv-dust-image-grid-split | 光伏积灰图像样例拼图与数据集划分 | 光伏, 积灰, 图像, 数据集划分
+  - 课堂角度：读取积灰/清洁光伏图像目录，统计各类数量，生成带类别标注的样例拼图，并做分层训练/验证/测试划分，方便学生在训练分类模型前检查图像质量与类别平衡。
+  - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
