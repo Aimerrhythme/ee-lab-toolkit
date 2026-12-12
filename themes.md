@@ -149,7 +149,7 @@ Format: `- [status] slug | Chinese title | keywords`
 
 ## 2026-12-11 补货（对接教辅短文 todo 的数据准备/评估工具）
 
-- [todo] mcsa-sideband-spectrum | 定子电流频谱与断条边频标注工具 | MCSA, 频谱, 转差率, 边频
+- [done] mcsa-sideband-spectrum | 定子电流频谱与断条边频标注工具 | MCSA, 频谱, 转差率, 边频
   - 课堂角度：读取 MCSA 断条数据 CSV，由转速估算转差率 s，对定子电流做 FFT 并在 (1±2s)f 处标注边频，输出健康与断条频谱对比图和边频幅值表，作为断条分类实验的特征来源。
   - 参考：https://github.com/lias-laboratory/mcsa-dc · https://doi.org/10.3390/s22239494
 

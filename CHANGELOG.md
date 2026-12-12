@@ -5,6 +5,8 @@ All notable tools and breaking changes are listed here.
 ## [Unreleased]
 
 ### Added
+- 2026-12-12 Tool `mcsa-sideband-spectrum`: MCSA stator-current spectrum on a synthetic 5 s / 2 kHz CSV with healthy and broken-bar currents and a speed column; slip `s = (n_s - n)/n_s` from a given slip, a given speed or the median speed, Hann/Hamming/rectangular-windowed single-sided FFT in dB relative to each record's fundamental, peak search near `(1 ± 2ks)f` for `k = 1..k_max`, healthy-vs-broken dB rise, a -50 dB classroom flag, sideband amplitude table CSV, k=1 mean-dB features and a two-panel comparison figure, with pytest, in Python (numpy/matplotlib) and base MATLAB.
+
 - 2026-12-10 Tool `pvlib-poa-baseline`: NOAA solar position (equation of time, declination, zenith, azimuth from north, refraction), Kasten–Young airmass, Spencer extraterrestrial DNI, Ineichen/Perez clear-sky GHI/DNI/DHI, Hay–Davies or isotropic POA (beam, sky, ground), Sandia open-rack cell temperature, and the PVWatts v5 DC equation on a synthetic June/December day. The builtin chain does not import pvlib; `engine="pvlib"` and `compare_with_pvlib` are optional and the pvlib tests skip when it is absent. Python (numpy/matplotlib) and base MATLAB.
 
 - 2026-12-09 Tool `gpr-kernel-playground`: hand-written RBF, periodic, white and RBF×periodic kernels with a Cholesky GP posterior (mean, latent and noisy std, 95% band, log marginal likelihood) on a synthetic two-day PV series, length-scale and kernel comparison with test RMSE and interval coverage, optional scikit-learn cross-check, in Python (numpy/matplotlib) and base MATLAB.
