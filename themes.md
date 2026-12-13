@@ -153,7 +153,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取 MCSA 断条数据 CSV，由转速估算转差率 s，对定子电流做 FFT 并在 (1±2s)f 处标注边频，输出健康与断条频谱对比图和边频幅值表，作为断条分类实验的特征来源。
   - 参考：https://github.com/lias-laboratory/mcsa-dc · https://doi.org/10.3390/s22239494
 
-- [todo] tsa-feature-table-baseline | 暂态稳定特征表加载与基线分类评估 | 暂态稳定, 特征表, 混淆矩阵, 基线
+- [done] tsa-feature-table-baseline | 暂态稳定特征表加载与基线分类评估 | 暂态稳定, 特征表, 混淆矩阵, 基线
   - 课堂角度：加载 39 节点暂态稳定特征表，检查稳定/不稳定样本比例、做标准化与分层划分，跑逻辑回归/决策树基线并输出混淆矩阵与漏判（不稳定判成稳定）统计，强调漏判代价。
   - 参考：https://zenodo.org/records/7350829
 

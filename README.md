@@ -104,6 +104,7 @@ python tools/<slug>/examples/run_demo.py
 | [gpr-kernel-playground](./tools/gpr-kernel-playground/) | done | 高斯过程核函数与置信带演示台：在合成两日光伏功率上切换 RBF、周期核、白噪声和局部周期核，用手写 Cholesky 后验比较均值、95% 置信带、对数边缘似然、测试 RMSE 与覆盖率 (GP kernel playground: mean, 95% band and marginal likelihood) |
 | [pvlib-poa-baseline](./tools/pvlib-poa-baseline/) | done | 光伏倾斜面辐照与理论出力基线：由经纬度和当地钟点算太阳位置，用 Ineichen 晴空模型得到 GHI/DNI/DHI，再按 Hay–Davies 或各向同性模型分解倾斜面直射/散射/地面反射，并用 PVWatts 直流公式给出理论出力；不装 pvlib 也能跑 (clear-sky POA irradiance and a PVWatts DC baseline) |
 | [mcsa-sideband-spectrum](./tools/mcsa-sideband-spectrum/) | done | 定子电流频谱与断条边频标注工具：读取含健康与断条两路定子电流的合成 CSV，由转速估算转差率 s，加窗 FFT 得到相对基波的 dB 谱，在 (1±2ks)f 附近标注边频，输出健康与断条频谱对比图和边频幅值表，作为断条分类实验的特征来源 (MCSA stator-current spectrum with broken-rotor-bar sideband markers) |
+| [tsa-feature-table-baseline](./tools/tsa-feature-table-baseline/) | done | 暂态稳定特征表加载与基线分类评估：读取每行一次故障仿真的合成特征表，统计稳定/失稳比例，做确定性分层划分与训练集标准化，跑多数类、加权逻辑回归和 CART 决策树基线，输出混淆矩阵、漏判率（失稳判成稳定）、误报率与逻辑回归阈值扫描，强调漏判代价 (TSA feature table baselines with confusion matrices and miss counts) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 
