@@ -1,0 +1,5 @@
+# SYNTHETIC IAED-style format 2 stamps in seconds. Not an Intever IAED recording.
+# Parser example only: end is 3 s, so this file does not match ui_waveform.csv (2 s).
+# format 2 columns: start load arc1 extinction1 arc2 extinction2 load_off end
+start load arc1 extinction1 arc2 extinction2 load_off end
+0.000 0.300 0.700 1.100 1.500 1.900 2.300 3.000

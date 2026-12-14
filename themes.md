@@ -157,7 +157,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：加载 39 节点暂态稳定特征表，检查稳定/不稳定样本比例、做标准化与分层划分，跑逻辑回归/决策树基线并输出混淆矩阵与漏判（不稳定判成稳定）统计，强调漏判代价。
   - 参考：https://zenodo.org/records/7350829
 
-- [todo] arc-event-window-labeler | 电弧事件标注解析与波形切窗工具 | 电弧故障, 标注, 滑动窗口, 波形
+- [done] arc-event-window-labeler | 电弧事件标注解析与波形切窗工具 | 电弧故障, 标注, 滑动窗口, 波形
   - 课堂角度：解析 IAED 的事件时间戳文件（start/load/arc/extinction/end），把电压电流波形按固定窗切分并打上"正常/燃弧"标签，画燃弧前后波形对比图，给电弧检测实验准备样本。
   - 参考：https://github.com/inteverdata/IAED · https://ieee-dataport.org/documents/intever-public-database-arcing-event-detection-iaed
 

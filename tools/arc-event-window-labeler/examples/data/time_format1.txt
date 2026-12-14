@@ -1,0 +1,5 @@
+# SYNTHETIC IAED-style event stamps in seconds. Not an Intever IAED recording.
+# format 1 columns: start load arc extinction end
+# states: start, turn on load, arc, extinction, end
+start load arc extinction end
+0.000 0.400 0.950 1.450 2.000
