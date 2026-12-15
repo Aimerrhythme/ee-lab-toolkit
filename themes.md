@@ -161,7 +161,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：解析 IAED 的事件时间戳文件（start/load/arc/extinction/end），把电压电流波形按固定窗切分并打上"正常/燃弧"标签，画燃弧前后波形对比图，给电弧检测实验准备样本。
   - 参考：https://github.com/inteverdata/IAED · https://ieee-dataport.org/documents/intever-public-database-arcing-event-detection-iaed
 
-- [todo] steel-power-factor-eda | 工业负荷功率因数与负荷类型探索分析 | 功率因数, 无功, 负荷类型, EDA
+- [done] steel-power-factor-eda | 工业负荷功率因数与负荷类型探索分析 | 功率因数, 无功, 负荷类型, EDA
   - 课堂角度：读取钢厂用电 CSV，按负荷类型与工作日/周末画有功—无功散点和功率因数箱线图，输出各类别样本量与特征统计表，让学生建模前先看懂数据。
   - 参考：https://archive.ics.uci.edu/dataset/851/steel%2Bindustry%2Benergy%2Bconsumption
 

@@ -106,6 +106,7 @@ python tools/<slug>/examples/run_demo.py
 | [mcsa-sideband-spectrum](./tools/mcsa-sideband-spectrum/) | done | 定子电流频谱与断条边频标注工具：读取含健康与断条两路定子电流的合成 CSV，由转速估算转差率 s，加窗 FFT 得到相对基波的 dB 谱，在 (1±2ks)f 附近标注边频，输出健康与断条频谱对比图和边频幅值表，作为断条分类实验的特征来源 (MCSA stator-current spectrum with broken-rotor-bar sideband markers) |
 | [tsa-feature-table-baseline](./tools/tsa-feature-table-baseline/) | done | 暂态稳定特征表加载与基线分类评估：读取每行一次故障仿真的合成特征表，统计稳定/失稳比例，做确定性分层划分与训练集标准化，跑多数类、加权逻辑回归和 CART 决策树基线，输出混淆矩阵、漏判率（失稳判成稳定）、误报率与逻辑回归阈值扫描，强调漏判代价 (TSA feature table baselines with confusion matrices and miss counts) |
 | [arc-event-window-labeler](./tools/arc-event-window-labeler/) | done | 电弧事件标注解析与波形切窗：解析 IAED 风格的 start/load/arc/extinction/end（及两段燃弧的格式 2）时间戳，把合成电压电流按固定窗切开并标成正常/燃弧，导出残差等特征，并画燃弧前后波形对比 (IAED-style event stamps, fixed windows, normal/arcing labels) |
+| [steel-power-factor-eda](./tools/steel-power-factor-eda/) | done | 工业负荷功率因数与负荷类型探索分析：按负荷类型×工作日/周末统计样本量与功率因数分位数，重算并核对功率因数，画有功—无功散点与功率因数箱线图 (steel-plant style load type and power-factor EDA) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 
