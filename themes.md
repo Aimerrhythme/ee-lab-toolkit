@@ -165,7 +165,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取钢厂用电 CSV，按负荷类型与工作日/周末画有功—无功散点和功率因数箱线图，输出各类别样本量与特征统计表，让学生建模前先看懂数据。
   - 参考：https://archive.ics.uci.edu/dataset/851/steel%2Bindustry%2Benergy%2Bconsumption
 
-- [todo] scada-normal-behavior-residual | SCADA 正常行为模型残差与异常评分台 | SCADA, 残差, 异常评分, 阈值
+- [done] scada-normal-behavior-residual | SCADA 正常行为模型残差与异常评分台 | SCADA, 残差, 异常评分, 阈值
   - 课堂角度：读取 CARE 数据集中一个子数据集，只用标注的正常训练段拟合简单正常行为模型，计算预测/重构残差并按阈值生成告警，输出残差曲线与事件标注对照图，为 CARE 评分做准备。
   - 参考：https://zenodo.org/records/15846963 · https://github.com/aefdi/EnergyFaultDetector
 

@@ -1,0 +1,3 @@
+# SYNTHETIC event info mimicking CARE event_info.csv; not the real CARE dataset.
+event_id;event_label;event_start;event_end;event_start_id;event_end_id;event_description;asset_id
+9001;anomaly;2023-02-15 21:20:00;2023-02-18 06:00:00;6608;6948;synthetic gearbox heating;0
