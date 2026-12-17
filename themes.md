@@ -169,6 +169,6 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取 CARE 数据集中一个子数据集，只用标注的正常训练段拟合简单正常行为模型，计算预测/重构残差并按阈值生成告警，输出残差曲线与事件标注对照图，为 CARE 评分做准备。
   - 参考：https://zenodo.org/records/15846963 · https://github.com/aefdi/EnergyFaultDetector
 
-- [todo] pv-dust-image-grid-split | 光伏积灰图像样例拼图与数据集划分 | 光伏, 积灰, 图像, 数据集划分
+- [done] pv-dust-image-grid-split | 光伏积灰图像样例拼图与数据集划分 | 光伏, 积灰, 图像, 数据集划分
   - 课堂角度：读取积灰/清洁光伏图像目录，统计各类数量，生成带类别标注的样例拼图，并做分层训练/验证/测试划分，方便学生在训练分类模型前检查图像质量与类别平衡。
   - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection

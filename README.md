@@ -108,6 +108,7 @@ python tools/<slug>/examples/run_demo.py
 | [arc-event-window-labeler](./tools/arc-event-window-labeler/) | done | 电弧事件标注解析与波形切窗：解析 IAED 风格的 start/load/arc/extinction/end（及两段燃弧的格式 2）时间戳，把合成电压电流按固定窗切开并标成正常/燃弧，导出残差等特征，并画燃弧前后波形对比 (IAED-style event stamps, fixed windows, normal/arcing labels) |
 | [steel-power-factor-eda](./tools/steel-power-factor-eda/) | done | 工业负荷功率因数与负荷类型探索分析：按负荷类型×工作日/周末统计样本量与功率因数分位数，重算并核对功率因数，画有功—无功散点与功率因数箱线图 (steel-plant style load type and power-factor EDA) |
 | [scada-normal-behavior-residual](./tools/scada-normal-behavior-residual/) | done | SCADA 正常行为模型残差与异常评分台：只用正常训练段拟合岭回归，计算残差并平滑，按训练残差阈值与连续点数生成告警，与事件标注窗口对照输出检出、延迟与误告警指标 (CARE-style SCADA normal-behavior residual and anomaly scoring) |
+| [pv-dust-image-grid-split](./tools/pv-dust-image-grid-split/) | done | 光伏积灰图像样例拼图与数据集划分：读取按类别子目录存放的光伏组件图像，统计各类数量与亮度/对比度/尺寸，生成带类别标注的样例拼图，按类别做固定种子的分层训练/验证/测试划分并导出划分清单 CSV (PV dust image class counts, labelled sample grid and seeded stratified split) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 
