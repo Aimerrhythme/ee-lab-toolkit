@@ -172,3 +172,28 @@ Format: `- [status] slug | Chinese title | keywords`
 - [done] pv-dust-image-grid-split | 光伏积灰图像样例拼图与数据集划分 | 光伏, 积灰, 图像, 数据集划分
   - 课堂角度：读取积灰/清洁光伏图像目录，统计各类数量，生成带类别标注的样例拼图，并做分层训练/验证/测试划分，方便学生在训练分类模型前检查图像质量与类别平衡。
   - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
+## 2026-12-18 补货（对接教辅短文 todo 的数据准备/评估工具）
+
+- [todo] pv-ir-metadata-explorer | 光伏红外图像元数据统计与类别拼图工具 | 光伏, 红外热成像, 类别不平衡, EDA
+  - 课堂角度：读取 InfraredSolarModules 的 `module_metadata.json`，统计 12 类故障的样本分布并画柱状图，随机抽取各类红外缩略图拼成对照板，让学生训练分类器前直观看到热斑/二极管/阴影的热图差异与类别不平衡。
+  - 参考：https://github.com/RaptorMaps/InfraredSolarModules · https://ai4earthscience.github.io/iclr-2020-workshop/papers/ai4earth22.pdf
+
+- [todo] pmsm-temp-feature-lag | PMSM 台架温度数据滑窗与滞后特征构建 | PMSM, 温度预测, 滑窗, 特征工程
+  - 课堂角度：读取电机台架 CSV（电流、电压、转速、冷却液温度等），按工况段（profile_id）切分防数据泄漏，生成电流平方热效应项与滑动均值滞后特征，并画永磁体温度与电流相关性图，给温度回归实验打底。
+  - 参考：https://github.com/upb-lea/deep-pmsm
+
+- [todo] magnet-steinmetz-baseline | 磁芯损耗 Steinmetz 公式拟合与误差对照工具 | 磁芯损耗, Steinmetz, 对数拟合, 电力电子
+  - 课堂角度：输入频率、磁通密度幅值与实测损耗表，用最小二乘在对数坐标下拟合经典 Steinmetz 参数（k, α, β），输出拟合曲线与相对误差分布图，作为神经网络损耗预测的物理基线。
+  - 参考：https://github.com/PrincetonUniversity/magnet · https://mag-net.princeton.edu/
+
+- [todo] citylearn-rbc-kpi-eval | CityLearn 峰谷电价规则控制与 KPI 评估脚本 | 需求响应, 峰谷电价, 削峰填谷, KPI
+  - 课堂角度：在 CityLearn 示例数据集上运行简单峰谷电价规则控制（RBC），画出净负荷曲线、储能 SOC 与分时电价对照图，输出峰值负荷与电费等核心 KPI，为后续强化学习策略提供可比基线。
+  - 参考：https://github.com/citylearn-project/CityLearn · https://www.citylearn.net/
+
+- [todo] battery-dqv-feature-extract | 锂电池前 100 周 ΔQ(V) 曲线与方差特征提取器 | 锂电池, ΔQ(V), 特征提取, RUL
+  - 课堂角度：读取早期循环充放电数据，将第 100 周与第 10 周的放电容量插值到统一电压网格上，计算 ΔQ(V) 曲线及其方差、最小值等关键特征，并画特征与循环寿命的对数散点图，复现经典早期寿命预测第一步。
+  - 参考：https://doi.org/10.1038/s41560-019-0356-8 · https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation
+
+- [todo] lv-voltage-corr-phase-cluster | 智能电表电压相关性矩阵与相位聚类演示 | 低压配网, 电压相关性, 相位辨识, 聚类
+  - 课堂角度：读取（或生成带噪声的三相）用户电压时序 CSV，计算一阶差分后的皮尔逊相关系数热力图并用层次聚类/K-Means 分出 A/B/C 三相，输出相序识别准确率与误判用户列表，直观演示户变相位辨识。
+  - 参考：https://github.com/AlexanderHoogsteyn/PhaseIdentification · https://arxiv.org/abs/2204.06372
