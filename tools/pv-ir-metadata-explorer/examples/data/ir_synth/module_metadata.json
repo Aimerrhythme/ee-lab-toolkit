@@ -1,0 +1,534 @@
+{
+ "0": {
+  "image_filepath": "images/0.jpg",
+  "anomaly_class": "Diode"
+ },
+ "1": {
+  "image_filepath": "images/1.jpg",
+  "anomaly_class": "Soiling"
+ },
+ "2": {
+  "image_filepath": "images/2.jpg",
+  "anomaly_class": "Cell"
+ },
+ "3": {
+  "image_filepath": "images/3.jpg",
+  "anomaly_class": "Offline-Module"
+ },
+ "4": {
+  "image_filepath": "images/4.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "5": {
+  "image_filepath": "images/5.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "6": {
+  "image_filepath": "images/6.jpg",
+  "anomaly_class": "Cell"
+ },
+ "7": {
+  "image_filepath": "images/7.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "8": {
+  "image_filepath": "images/8.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "9": {
+  "image_filepath": "images/9.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "10": {
+  "image_filepath": "images/10.jpg",
+  "anomaly_class": "Diode"
+ },
+ "11": {
+  "image_filepath": "images/11.jpg",
+  "anomaly_class": "Diode"
+ },
+ "12": {
+  "image_filepath": "images/12.jpg",
+  "anomaly_class": "Cell"
+ },
+ "13": {
+  "image_filepath": "images/13.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "14": {
+  "image_filepath": "images/14.jpg",
+  "anomaly_class": "Cell"
+ },
+ "15": {
+  "image_filepath": "images/15.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "16": {
+  "image_filepath": "images/16.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "17": {
+  "image_filepath": "images/17.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "18": {
+  "image_filepath": "images/18.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "19": {
+  "image_filepath": "images/19.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "20": {
+  "image_filepath": "images/20.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "21": {
+  "image_filepath": "images/21.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "22": {
+  "image_filepath": "images/22.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "23": {
+  "image_filepath": "images/23.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "24": {
+  "image_filepath": "images/24.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "25": {
+  "image_filepath": "images/25.jpg",
+  "anomaly_class": "Cell"
+ },
+ "26": {
+  "image_filepath": "images/26.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "27": {
+  "image_filepath": "images/27.jpg",
+  "anomaly_class": "Cell"
+ },
+ "28": {
+  "image_filepath": "images/28.jpg",
+  "anomaly_class": "Cracking"
+ },
+ "29": {
+  "image_filepath": "images/29.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "30": {
+  "image_filepath": "images/30.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "31": {
+  "image_filepath": "images/31.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "32": {
+  "image_filepath": "images/32.jpg",
+  "anomaly_class": "Cell-Multi"
+ },
+ "33": {
+  "image_filepath": "images/33.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "34": {
+  "image_filepath": "images/34.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "35": {
+  "image_filepath": "images/35.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "36": {
+  "image_filepath": "images/36.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "37": {
+  "image_filepath": "images/37.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "38": {
+  "image_filepath": "images/38.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "39": {
+  "image_filepath": "images/39.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "40": {
+  "image_filepath": "images/40.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "41": {
+  "image_filepath": "images/41.jpg",
+  "anomaly_class": "Diode-Multi"
+ },
+ "42": {
+  "image_filepath": "images/42.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "43": {
+  "image_filepath": "images/43.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "44": {
+  "image_filepath": "images/44.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "45": {
+  "image_filepath": "images/45.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "46": {
+  "image_filepath": "images/46.jpg",
+  "anomaly_class": "Cell"
+ },
+ "47": {
+  "image_filepath": "images/47.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "48": {
+  "image_filepath": "images/48.jpg",
+  "anomaly_class": "Diode"
+ },
+ "49": {
+  "image_filepath": "images/49.jpg",
+  "anomaly_class": "Cell"
+ },
+ "50": {
+  "image_filepath": "images/50.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "51": {
+  "image_filepath": "images/51.jpg",
+  "anomaly_class": "Soiling"
+ },
+ "52": {
+  "image_filepath": "images/52.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "53": {
+  "image_filepath": "images/53.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "54": {
+  "image_filepath": "images/54.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "55": {
+  "image_filepath": "images/55.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "56": {
+  "image_filepath": "images/56.jpg",
+  "anomaly_class": "Diode-Multi"
+ },
+ "57": {
+  "image_filepath": "images/57.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "58": {
+  "image_filepath": "images/58.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "59": {
+  "image_filepath": "images/59.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "60": {
+  "image_filepath": "images/60.jpg",
+  "anomaly_class": "Diode-Multi"
+ },
+ "61": {
+  "image_filepath": "images/61.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "62": {
+  "image_filepath": "images/62.jpg",
+  "anomaly_class": "Diode"
+ },
+ "63": {
+  "image_filepath": "images/63.jpg",
+  "anomaly_class": "Diode"
+ },
+ "64": {
+  "image_filepath": "images/64.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "65": {
+  "image_filepath": "images/65.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "66": {
+  "image_filepath": "images/66.jpg",
+  "anomaly_class": "Cracking"
+ },
+ "67": {
+  "image_filepath": "images/67.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "68": {
+  "image_filepath": "images/68.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "69": {
+  "image_filepath": "images/69.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "70": {
+  "image_filepath": "images/70.jpg",
+  "anomaly_class": "Hot-Spot-Multi"
+ },
+ "71": {
+  "image_filepath": "images/71.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "72": {
+  "image_filepath": "images/72.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "73": {
+  "image_filepath": "images/73.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "74": {
+  "image_filepath": "images/74.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "75": {
+  "image_filepath": "images/75.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "76": {
+  "image_filepath": "images/76.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "77": {
+  "image_filepath": "images/77.jpg",
+  "anomaly_class": "Cell"
+ },
+ "78": {
+  "image_filepath": "images/78.jpg",
+  "anomaly_class": "Cell"
+ },
+ "79": {
+  "image_filepath": "images/79.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "80": {
+  "image_filepath": "images/80.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "81": {
+  "image_filepath": "images/81.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "82": {
+  "image_filepath": "images/82.jpg",
+  "anomaly_class": "Cell-Multi"
+ },
+ "83": {
+  "image_filepath": "images/83.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "84": {
+  "image_filepath": "images/84.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "85": {
+  "image_filepath": "images/85.jpg",
+  "anomaly_class": "Diode-Multi"
+ },
+ "86": {
+  "image_filepath": "images/86.jpg",
+  "anomaly_class": "Hot-Spot-Multi"
+ },
+ "87": {
+  "image_filepath": "images/87.jpg",
+  "anomaly_class": "Cell-Multi"
+ },
+ "88": {
+  "image_filepath": "images/88.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "89": {
+  "image_filepath": "images/89.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "90": {
+  "image_filepath": "images/90.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "91": {
+  "image_filepath": "images/91.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "92": {
+  "image_filepath": "images/92.jpg",
+  "anomaly_class": "Cell"
+ },
+ "93": {
+  "image_filepath": "images/93.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "94": {
+  "image_filepath": "images/94.jpg",
+  "anomaly_class": "Soiling"
+ },
+ "95": {
+  "image_filepath": "images/95.jpg",
+  "anomaly_class": "Cell-Multi"
+ },
+ "96": {
+  "image_filepath": "images/96.jpg",
+  "anomaly_class": "Cell"
+ },
+ "97": {
+  "image_filepath": "images/97.jpg",
+  "anomaly_class": "Offline-Module"
+ },
+ "98": {
+  "image_filepath": "images/98.jpg",
+  "anomaly_class": "Diode"
+ },
+ "99": {
+  "image_filepath": "images/99.jpg",
+  "anomaly_class": "Cell-Multi"
+ },
+ "100": {
+  "image_filepath": "images/100.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "101": {
+  "image_filepath": "images/101.jpg",
+  "anomaly_class": "Cell-Multi"
+ },
+ "102": {
+  "image_filepath": "images/102.jpg",
+  "anomaly_class": "Hot-Spot-Multi"
+ },
+ "103": {
+  "image_filepath": "images/103.jpg",
+  "anomaly_class": "Diode"
+ },
+ "104": {
+  "image_filepath": "images/104.jpg",
+  "anomaly_class": "Soiling"
+ },
+ "105": {
+  "image_filepath": "images/105.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "106": {
+  "image_filepath": "images/106.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "107": {
+  "image_filepath": "images/107.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "108": {
+  "image_filepath": "images/108.jpg",
+  "anomaly_class": "Soiling"
+ },
+ "109": {
+  "image_filepath": "images/109.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "110": {
+  "image_filepath": "images/110.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "111": {
+  "image_filepath": "images/111.jpg",
+  "anomaly_class": "Shadowing"
+ },
+ "112": {
+  "image_filepath": "images/112.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "113": {
+  "image_filepath": "images/113.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "114": {
+  "image_filepath": "images/114.jpg",
+  "anomaly_class": "Offline-Module"
+ },
+ "115": {
+  "image_filepath": "images/115.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "116": {
+  "image_filepath": "images/116.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "117": {
+  "image_filepath": "images/117.jpg",
+  "anomaly_class": "Vegetation"
+ },
+ "118": {
+  "image_filepath": "images/118.jpg",
+  "anomaly_class": "Offline-Module"
+ },
+ "119": {
+  "image_filepath": "images/119.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "120": {
+  "image_filepath": "images/120.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "121": {
+  "image_filepath": "images/121.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "122": {
+  "image_filepath": "images/122.jpg",
+  "anomaly_class": "Cracking"
+ },
+ "123": {
+  "image_filepath": "images/123.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "124": {
+  "image_filepath": "images/124.jpg",
+  "anomaly_class": "Cracking"
+ },
+ "125": {
+  "image_filepath": "images/125.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "126": {
+  "image_filepath": "images/126.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "127": {
+  "image_filepath": "images/127.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "128": {
+  "image_filepath": "images/128.jpg",
+  "anomaly_class": "Hot-Spot"
+ },
+ "129": {
+  "image_filepath": "images/129.jpg",
+  "anomaly_class": "No-Anomaly"
+ },
+ "130": {
+  "image_filepath": "images/130.jpg",
+  "anomaly_class": "Diode"
+ },
+ "131": {
+  "image_filepath": "images/131.jpg",
+  "anomaly_class": "Diode-Multi"
+ },
+ "132": {
+  "image_filepath": "images/132.jpg",
+  "anomaly_class": "Vegetation"
+ }
+}

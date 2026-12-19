@@ -174,7 +174,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
 ## 2026-12-18 补货（对接教辅短文 todo 的数据准备/评估工具）
 
-- [todo] pv-ir-metadata-explorer | 光伏红外图像元数据统计与类别拼图工具 | 光伏, 红外热成像, 类别不平衡, EDA
+- [done] pv-ir-metadata-explorer | 光伏红外图像元数据统计与类别拼图工具 | 光伏, 红外热成像, 类别不平衡, EDA
   - 课堂角度：读取 InfraredSolarModules 的 `module_metadata.json`，统计 12 类故障的样本分布并画柱状图，随机抽取各类红外缩略图拼成对照板，让学生训练分类器前直观看到热斑/二极管/阴影的热图差异与类别不平衡。
   - 参考：https://github.com/RaptorMaps/InfraredSolarModules · https://ai4earthscience.github.io/iclr-2020-workshop/papers/ai4earth22.pdf
 
