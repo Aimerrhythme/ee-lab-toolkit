@@ -178,7 +178,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取 InfraredSolarModules 的 `module_metadata.json`，统计 12 类故障的样本分布并画柱状图，随机抽取各类红外缩略图拼成对照板，让学生训练分类器前直观看到热斑/二极管/阴影的热图差异与类别不平衡。
   - 参考：https://github.com/RaptorMaps/InfraredSolarModules · https://ai4earthscience.github.io/iclr-2020-workshop/papers/ai4earth22.pdf
 
-- [todo] pmsm-temp-feature-lag | PMSM 台架温度数据滑窗与滞后特征构建 | PMSM, 温度预测, 滑窗, 特征工程
+- [done] pmsm-temp-feature-lag | PMSM 台架温度数据滑窗与滞后特征构建 | PMSM, 温度预测, 滑窗, 特征工程
   - 课堂角度：读取电机台架 CSV（电流、电压、转速、冷却液温度等），按工况段（profile_id）切分防数据泄漏，生成电流平方热效应项与滑动均值滞后特征，并画永磁体温度与电流相关性图，给温度回归实验打底。
   - 参考：https://github.com/upb-lea/deep-pmsm
 
