@@ -182,7 +182,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取电机台架 CSV（电流、电压、转速、冷却液温度等），按工况段（profile_id）切分防数据泄漏，生成电流平方热效应项与滑动均值滞后特征，并画永磁体温度与电流相关性图，给温度回归实验打底。
   - 参考：https://github.com/upb-lea/deep-pmsm
 
-- [todo] magnet-steinmetz-baseline | 磁芯损耗 Steinmetz 公式拟合与误差对照工具 | 磁芯损耗, Steinmetz, 对数拟合, 电力电子
+- [done] magnet-steinmetz-baseline | 磁芯损耗 Steinmetz 公式拟合与误差对照工具 | 磁芯损耗, Steinmetz, 对数拟合, 电力电子
   - 课堂角度：输入频率、磁通密度幅值与实测损耗表，用最小二乘在对数坐标下拟合经典 Steinmetz 参数（k, α, β），输出拟合曲线与相对误差分布图，作为神经网络损耗预测的物理基线。
   - 参考：https://github.com/PrincetonUniversity/magnet · https://mag-net.princeton.edu/
 

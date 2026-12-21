@@ -111,6 +111,7 @@ python tools/<slug>/examples/run_demo.py
 | [pv-dust-image-grid-split](./tools/pv-dust-image-grid-split/) | done | 光伏积灰图像样例拼图与数据集划分：读取按类别子目录存放的光伏组件图像，统计各类数量与亮度/对比度/尺寸，生成带类别标注的样例拼图，按类别做固定种子的分层训练/验证/测试划分并导出划分清单 CSV (PV dust image class counts, labelled sample grid and seeded stratified split) |
 | [pv-ir-metadata-explorer](./tools/pv-ir-metadata-explorer/) | done | 光伏红外图像元数据统计与类别拼图工具：读取 InfraredSolarModules 风格的 module_metadata.json，统计 12 类故障的样本数与占比，计算不平衡比（最多类/最少类），画按样本数排序的类别分布柱状图，按固定种子从每类抽取红外缩略图拼成带类别名与样本数的类别对照板 (PV infrared metadata class counts, imbalance ratio and seeded class comparison board) |
 | [pmsm-temp-feature-lag](./tools/pmsm-temp-feature-lag/) | done | PMSM 台架温度数据滑窗与滞后特征构建：按连续工况段 profile_id 计算电流平方热效应、尾随滑动均值与滞后特征，丢掉段首历史不足的样本，并按整段工况划分训练/测试，输出特征表、与永磁体温度的相关系数和相关性图 (PMSM bench temperature lag and sliding-window features, split by profile) |
+| [magnet-steinmetz-baseline](./tools/magnet-steinmetz-baseline/) | done | 磁芯损耗 Steinmetz 公式拟合与误差对照工具：读取频率、磁通密度峰值与损耗密度 CSV，在对数坐标下用最小二乘拟合 P_v = k·f^α·B^β 的 k、α、β，输出相对误差、MAPE、对数域 R² 与逐频率误差，画按频率分组的双对数拟合图和相对误差分布图，作为神经网络损耗预测的物理基线 (Steinmetz core-loss fit by log-domain least squares with relative-error analysis) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 
