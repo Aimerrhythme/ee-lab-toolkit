@@ -186,7 +186,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：输入频率、磁通密度幅值与实测损耗表，用最小二乘在对数坐标下拟合经典 Steinmetz 参数（k, α, β），输出拟合曲线与相对误差分布图，作为神经网络损耗预测的物理基线。
   - 参考：https://github.com/PrincetonUniversity/magnet · https://mag-net.princeton.edu/
 
-- [todo] citylearn-rbc-kpi-eval | CityLearn 峰谷电价规则控制与 KPI 评估脚本 | 需求响应, 峰谷电价, 削峰填谷, KPI
+- [done] citylearn-rbc-kpi-eval | CityLearn 峰谷电价规则控制与 KPI 评估脚本 | 需求响应, 峰谷电价, 削峰填谷, KPI
   - 课堂角度：在 CityLearn 示例数据集上运行简单峰谷电价规则控制（RBC），画出净负荷曲线、储能 SOC 与分时电价对照图，输出峰值负荷与电费等核心 KPI，为后续强化学习策略提供可比基线。
   - 参考：https://github.com/citylearn-project/CityLearn · https://www.citylearn.net/
 
