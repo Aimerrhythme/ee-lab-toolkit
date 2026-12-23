@@ -113,6 +113,7 @@ python tools/<slug>/examples/run_demo.py
 | [pmsm-temp-feature-lag](./tools/pmsm-temp-feature-lag/) | done | PMSM 台架温度数据滑窗与滞后特征构建：按连续工况段 profile_id 计算电流平方热效应、尾随滑动均值与滞后特征，丢掉段首历史不足的样本，并按整段工况划分训练/测试，输出特征表、与永磁体温度的相关系数和相关性图 (PMSM bench temperature lag and sliding-window features, split by profile) |
 | [magnet-steinmetz-baseline](./tools/magnet-steinmetz-baseline/) | done | 磁芯损耗 Steinmetz 公式拟合与误差对照工具：读取频率、磁通密度峰值与损耗密度 CSV，在对数坐标下用最小二乘拟合 P_v = k·f^α·B^β 的 k、α、β，输出相对误差、MAPE、对数域 R² 与逐频率误差，画按频率分组的双对数拟合图和相对误差分布图，作为神经网络损耗预测的物理基线 (Steinmetz core-loss fit by log-domain least squares with relative-error analysis) |
 | [citylearn-rbc-kpi-eval](./tools/citylearn-rbc-kpi-eval/) | done | CityLearn 峰谷电价规则控制与 KPI 评估脚本：在合成的 CityLearn 风格多建筑逐时数据上，为每栋建筑的电池运行谷价均摊充电、峰价均摊放电（不反送）、平时段光伏富余充电的规则控制器，与无电池基线比较小区峰值净负荷、日峰值平均、爬坡量、负荷率、电费和碳排放等 KPI，输出时序与 KPI 对照 CSV 和净负荷/SOC/电价三联图，作为强化学习策略的可比基线 (CityLearn-style TOU rule-based battery control and demand-response KPI evaluation) |
+| [battery-dqv-feature-extract](./tools/battery-dqv-feature-extract/) | done | 锂电池前 100 周 ΔQ(V) 曲线与方差特征提取器：把每只电池第 10 周与第 100 周的放电容量曲线插值到统一电压网格，计算 ΔQ(V) = Q100(V) − Q10(V) 及其方差、最小值、均值、偏度与峰度，并画按寿命着色的 ΔQ(V) 曲线和特征对循环寿命的对数散点与线性拟合，复现早期寿命预测的第一步 (early-cycle ΔQ(V) curves and variance features for lithium-ion cycle life) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

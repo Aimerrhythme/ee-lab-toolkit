@@ -190,7 +190,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：在 CityLearn 示例数据集上运行简单峰谷电价规则控制（RBC），画出净负荷曲线、储能 SOC 与分时电价对照图，输出峰值负荷与电费等核心 KPI，为后续强化学习策略提供可比基线。
   - 参考：https://github.com/citylearn-project/CityLearn · https://www.citylearn.net/
 
-- [todo] battery-dqv-feature-extract | 锂电池前 100 周 ΔQ(V) 曲线与方差特征提取器 | 锂电池, ΔQ(V), 特征提取, RUL
+- [done] battery-dqv-feature-extract | 锂电池前 100 周 ΔQ(V) 曲线与方差特征提取器 | 锂电池, ΔQ(V), 特征提取, RUL
   - 课堂角度：读取早期循环充放电数据，将第 100 周与第 10 周的放电容量插值到统一电压网格上，计算 ΔQ(V) 曲线及其方差、最小值等关键特征，并画特征与循环寿命的对数散点图，复现经典早期寿命预测第一步。
   - 参考：https://doi.org/10.1038/s41560-019-0356-8 · https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation
 
