@@ -194,6 +194,6 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取早期循环充放电数据，将第 100 周与第 10 周的放电容量插值到统一电压网格上，计算 ΔQ(V) 曲线及其方差、最小值等关键特征，并画特征与循环寿命的对数散点图，复现经典早期寿命预测第一步。
   - 参考：https://doi.org/10.1038/s41560-019-0356-8 · https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation
 
-- [todo] lv-voltage-corr-phase-cluster | 智能电表电压相关性矩阵与相位聚类演示 | 低压配网, 电压相关性, 相位辨识, 聚类
+- [done] lv-voltage-corr-phase-cluster | 智能电表电压相关性矩阵与相位聚类演示 | 低压配网, 电压相关性, 相位辨识, 聚类
   - 课堂角度：读取（或生成带噪声的三相）用户电压时序 CSV，计算一阶差分后的皮尔逊相关系数热力图并用层次聚类/K-Means 分出 A/B/C 三相，输出相序识别准确率与误判用户列表，直观演示户变相位辨识。
   - 参考：https://github.com/AlexanderHoogsteyn/PhaseIdentification · https://arxiv.org/abs/2204.06372
