@@ -197,3 +197,28 @@ Format: `- [status] slug | Chinese title | keywords`
 - [todo] lv-voltage-corr-phase-cluster | 智能电表电压相关性矩阵与相位聚类演示 | 低压配网, 电压相关性, 相位辨识, 聚类
   - 课堂角度：读取（或生成带噪声的三相）用户电压时序 CSV，计算一阶差分后的皮尔逊相关系数热力图并用层次聚类/K-Means 分出 A/B/C 三相，输出相序识别准确率与误判用户列表，直观演示户变相位辨识。
   - 参考：https://github.com/AlexanderHoogsteyn/PhaseIdentification · https://arxiv.org/abs/2204.06372
+## 2026-12-25 补货（电气×ML 课堂实验数据准备/基线/评估工具）
+
+- [todo] skippd-sky-cloud-ratio | 天空图像云量红蓝比与光伏爬坡特征提取 | 光伏, 天空图像, 云量特征, 短期预测
+  - 课堂角度：读取 SKIPP'D 公开光伏天空图像与功率样本，用像素红蓝比（RBR）估算瞬时云量占比，并与 5–15 min 后的光伏功率爬坡率画散点对照，让学生直观体会「图像视觉特征如何服务光伏超短期预测」。
+  - 参考：https://github.com/yuhao-nie/Stanford-solar-forecasting-dataset
+
+- [todo] gem-motor-step-logger | 电机仿真环境阶跃响应与转速控制基线采集 | 电机控制, 仿真数据, PID, 强化学习
+  - 课堂角度：基于开源 Gym Electric Motor（GEM）搭建直流/永磁电机转速阶跃仿真，先跑经典 PI 控制记录电流、转速与超调/调节时间 CSV，作为后续强化学习或神经网络控制器的统一评测基线与数据集。
+  - 参考：https://github.com/upb-lea/gym-electric-motor
+
+- [todo] opsd-duck-curve-ramp | 区域电网净负荷「鸭子曲线」与爬坡率统计工具 | 净负荷, 鸭子曲线, 风光消纳, EDA
+  - 课堂角度：读取 Open Power System Data（OPSD）公开负荷与风光出力时序，按季节绘制日净负荷曲线并统计傍晚最大爬坡率，帮专科/专升本学生在做负荷预测前先看懂高比例新能源下的调峰压力。
+  - 参考：https://github.com/Open-Power-System-Data/time_series
+
+- [todo] dcopf-surrogate-dataset | IEEE 节点系统直流最优潮流（DC-OPF）样本批量生成器 | 最优潮流, 代理模型, pandapower, 数据集生成
+  - 课堂角度：用 pandapower 在 IEEE 14/30 节点算例上对负荷做随机扰动并批量求解直流最优潮流，导出「各节点负荷 → 发电机出力与线路负载率」CSV，方便学生上手训练回归代理模型替代反复潮流优化。
+  - 参考：https://github.com/e2nIEE/pandapower · https://github.com/power-grid-lib/pglib-opf
+
+- [todo] eis-nyquist-ecm-fit | 锂电池电化学阻抗谱（EIS）奈奎斯特图与等效电路拟合 | 锂电池, EIS, 等效电路, SOH
+  - 课堂角度：借助 impedance.py 读取电池阻抗频谱数据，绘制奈奎斯特（Nyquist）图并拟合 Randles 等效电路参数（欧姆内阻 R0、电荷转移电阻 Rct 等），把电工《电路》里的阻抗概念直接接到电池健康状态（SOH）特征工程。
+  - 参考：https://github.com/ECSHackWeek/impedance.py
+
+- [todo] grid2op-line-overload-eval | 电网拓扑调度基线与线路过载率评测脚本 | 电网调度, N-1, 线路过载, 强化学习
+  - 课堂角度：对应教辅短文 `grid2op-rl-intro`，在 Grid2Op 轻量教学场景下运行「不做动作（do-nothing）」与简单过载重连规则基线，输出各步最大线路负载率曲线与存活步数统计，帮学生理解强化学习电网调度的评估指标。
+  - 参考：https://github.com/rte-france/Grid2Op
