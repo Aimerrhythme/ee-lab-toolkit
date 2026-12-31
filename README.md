@@ -115,6 +115,7 @@ python tools/<slug>/examples/run_demo.py
 | [citylearn-rbc-kpi-eval](./tools/citylearn-rbc-kpi-eval/) | done | CityLearn 峰谷电价规则控制与 KPI 评估脚本：在合成的 CityLearn 风格多建筑逐时数据上，为每栋建筑的电池运行谷价均摊充电、峰价均摊放电（不反送）、平时段光伏富余充电的规则控制器，与无电池基线比较小区峰值净负荷、日峰值平均、爬坡量、负荷率、电费和碳排放等 KPI，输出时序与 KPI 对照 CSV 和净负荷/SOC/电价三联图，作为强化学习策略的可比基线 (CityLearn-style TOU rule-based battery control and demand-response KPI evaluation) |
 | [battery-dqv-feature-extract](./tools/battery-dqv-feature-extract/) | done | 锂电池前 100 周 ΔQ(V) 曲线与方差特征提取器：把每只电池第 10 周与第 100 周的放电容量曲线插值到统一电压网格，计算 ΔQ(V) = Q100(V) − Q10(V) 及其方差、最小值、均值、偏度与峰度，并画按寿命着色的 ΔQ(V) 曲线和特征对循环寿命的对数散点与线性拟合，复现早期寿命预测的第一步 (early-cycle ΔQ(V) curves and variance features for lithium-ion cycle life) |
 | [lv-voltage-corr-phase-cluster](./tools/lv-voltage-corr-phase-cluster/) | done | 智能电表电压相关性矩阵与相位聚类演示：读取低压台区用户电压宽表，对一阶差分序列计算皮尔逊相关矩阵，以 1−r 为距离做平均连接层次聚类分成 A/B/C 三相，结合档案相位表枚举簇到相别的最优一一映射，输出相序识别准确率与误判用户列表，并画按簇着色的电压曲线、相关性热力图和簇内平均相关柱状图 (smart-meter voltage correlation matrix and phase clustering) |
+| [skippd-sky-cloud-ratio](./tools/skippd-sky-cloud-ratio/) | done | 天空图像云量红蓝比与光伏爬坡特征提取：读取天空图像清单与同时刻光伏功率，按像素红蓝比 RBR = R/max(B,1) 判定云像素并排除饱和太阳圆盘，得到瞬时云量占比，再计算 5/15 分钟向前爬坡率，输出云量与功率、云量与爬坡、5 分钟云量变化与 15 分钟爬坡的相关，并画天空样例、双轴曲线和散点 (sky-image red-blue ratio cloud fraction and PV ramp features) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

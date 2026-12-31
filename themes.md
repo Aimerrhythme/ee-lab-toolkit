@@ -199,7 +199,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 参考：https://github.com/AlexanderHoogsteyn/PhaseIdentification · https://arxiv.org/abs/2204.06372
 ## 2026-12-25 补货（电气×ML 课堂实验数据准备/基线/评估工具）
 
-- [todo] skippd-sky-cloud-ratio | 天空图像云量红蓝比与光伏爬坡特征提取 | 光伏, 天空图像, 云量特征, 短期预测
+- [done] skippd-sky-cloud-ratio | 天空图像云量红蓝比与光伏爬坡特征提取 | 光伏, 天空图像, 云量特征, 短期预测
   - 课堂角度：读取 SKIPP'D 公开光伏天空图像与功率样本，用像素红蓝比（RBR）估算瞬时云量占比，并与 5–15 min 后的光伏功率爬坡率画散点对照，让学生直观体会「图像视觉特征如何服务光伏超短期预测」。
   - 参考：https://github.com/yuhao-nie/Stanford-solar-forecasting-dataset
 
