@@ -3,7 +3,27 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![MATLAB R2021b+](https://img.shields.io/badge/MATLAB-R2021b+-orange.svg)](https://www.mathworks.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Tools](https://img.shields.io/badge/tools-growing-brightgreen.svg)](./tools)
+[![Python CI](https://github.com/Aimerrhythme/ee-lab-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Aimerrhythme/ee-lab-toolkit/actions/workflows/ci.yml)
+
+**[English quick start](README.en.md)** · [本地运行](#quick-start) · [工具目录](#tool-index) · [实验数据来源](labs/data/README.md)
+
+## 三个可以直接运行的实验
+
+**Start with one question.** Open a notebook in Colab and choose **Runtime → Run all**. GitHub also shows saved plots and results.
+
+在 Colab 中选择「运行时 → 全部运行」，首次使用可能需要登录。也可直接阅读已保存结果的 Notebook。
+
+| 实验 / Lab | 课堂问题 | 在线运行 | 预览与代码 |
+| --- | --- | --- | --- |
+| 01 · Harmonics | 去掉五次谐波后，还剩多少电流畸变？ | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](notebooks/01-harmonics.ipynb) · [工具](tools/fft-thd/) |
+| 02 · Solar PV | 多云与晴天的发电量相差多少？ | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](notebooks/02-solar.ipynb) · [工具](tools/pv-daily-features/) |
+| 03 · Load fitting | 神经网络能否更准确地拟合晚高峰？ | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](notebooks/03-load-fit.ipynb) · [工具](tools/load-curve-dnn-fit/) |
+
+[![谐波实测输出，合成样本的 THD 为 24.72%，五次谐波最突出](docs/results/harmonics.png)](notebooks/01-harmonics.ipynb)
+
+*50 Hz 合成电流，统计第 2 至 7 次谐波。* [查看光伏结果](docs/results/solar.png) · [查看负荷拟合结果](docs/results/load-fit.png) · [延伸到 LC 滤波器仿真](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/lc-harmonic-filter)
+
+## About
 
 面向电气工程教学与实验的 **Matlab + Python 双版本**小工具集：负荷处理、PID 演示、标幺换算、波形分析等。每个工具目录结构统一，课堂可直接跑示例。
 
@@ -49,13 +69,31 @@ ee-lab-toolkit/
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python tools/<slug>/examples/run_demo.py
+python labs/run_labs.py                       # 三个实验，出图到 labs/output/
+python tools/fft-thd/examples/run_demo.py    # 单个工具示例
 ```
 
 ### MATLAB
 
-1. 打开 MATLAB，把仓库根目录加入路径，或 `cd` 到 `tools/<slug>/matlab`
+在仓库根目录执行 `addpath('labs'); run_labs` 运行三个实验。单独运行一个工具时，可按以下步骤操作。
+
+1. 进入 `tools/<slug>/matlab` 目录
 2. 运行对应 `demo_*.m`（见各工具 README）
+
+### 与原始数据仓库联动
+
+教材配套数据来自 [ee-open-data-samples](https://github.com/Aimerrhythme/ee-open-data-samples)。默认读取仓库内的合成数据副本。若两个仓库位于同一父目录，可直接读取数据仓库，无需手工处理时间戳或重命名列。
+
+```bash
+python labs/run_labs.py --data ../ee-open-data-samples/datasets
+```
+
+```matlab
+addpath('labs')
+run_labs('../ee-open-data-samples/datasets')
+```
+
+三组实验的参数、实测结果和延伸问题见 [English walkthrough](README.en.md)。负荷实验评估样本内拟合，预测能力需要使用未参与训练的时段另行检验。
 
 ## Tool index
 

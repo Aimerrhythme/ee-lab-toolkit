@@ -15,6 +15,12 @@
 - MATLAB: R2021b+-friendly, avoid unavailable toolboxes unless declared in the tool README
 - Prefer clear names over cleverness; Chinese OK in README, English preferred for function identifiers
 
+## Reproducible examples
+
+Use an explicit file path for generators. For example, `runpy.run_path(str(TOOL / "examples" / "make_data.py"))` returns a namespace local to the tool. A bare `import make_data` can accidentally reuse another tool's generator when pytest collects the entire repository. Run `python -m pytest -q` from the root before submitting changes.
+
+When changing the linked labs, check the original CSVs and bundled snapshots, regenerate the figures with `python labs/run_labs.py --out docs/results`, and rerun the notebooks. The notebooks embed their input arrays and plotting functions so they also work offline. Check their saved results against the runners and update the source links together with any data changes.
+
 ## Safety
 
 Do not commit student names, IDs, grades, or non-public utility data.
