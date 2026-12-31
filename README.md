@@ -9,17 +9,17 @@
 
 ## 三个可以直接运行的实验
 
-**Start with one question.** Open a notebook in Colab and choose **Runtime → Run all**. GitHub also shows saved plots and results.
+**Try now** to explore the data in your browser without signing in. Download the notebook with your settings, or run the original in Colab.
 
-在 Colab 中选择「运行时 → 全部运行」，首次使用可能需要登录。也可直接阅读已保存结果的 Notebook。
+选「免登录」直接调参、看图并下载对应的 Notebook。选 Colab 后点击「运行时 → 全部运行」可执行原版 Python，首次使用可能需要登录。
 
 | 实验 / Lab | 课堂问题 | 在线运行 | 预览与代码 |
 | --- | --- | --- | --- |
-| 01 · Harmonics | 去掉五次谐波后，还剩多少电流畸变？ | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](notebooks/01-harmonics.ipynb) · [工具](tools/fft-thd/) |
-| 02 · Solar PV | 多云与晴天的发电量相差多少？ | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](notebooks/02-solar.ipynb) · [工具](tools/pv-daily-features/) |
-| 03 · Load fitting | 神经网络能否更准确地拟合晚高峰？ | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](notebooks/03-load-fit.ipynb) · [工具](tools/load-curve-dnn-fit/) |
+| 01 · Harmonics | 去掉五次谐波后，还剩多少电流畸变？ | [免登录](https://aimerrhythme.github.io/Yiding.github.io/labs/?lang=zh#harmonics) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](notebooks/01-harmonics.ipynb) · [工具](tools/fft-thd/) |
+| 02 · Solar PV | 多云与晴天的发电量相差多少？ | [免登录](https://aimerrhythme.github.io/Yiding.github.io/labs/?lang=zh#solar) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](notebooks/02-solar.ipynb) · [工具](tools/pv-daily-features/) |
+| 03 · Load fitting | 神经网络能否更准确地拟合晚高峰？ | [免登录](https://aimerrhythme.github.io/Yiding.github.io/labs/?lang=zh#load) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](notebooks/03-load-fit.ipynb) · [工具](tools/load-curve-dnn-fit/) |
 
-[![谐波实测输出，合成样本的 THD 为 24.72%，五次谐波最突出](docs/results/harmonics.png)](notebooks/01-harmonics.ipynb)
+[![谐波分析运行结果，合成样本的 THD 为 24.72%，五次谐波最突出](docs/results/harmonics.png)](notebooks/01-harmonics.ipynb)
 
 *50 Hz 合成电流，统计第 2 至 7 次谐波。* [查看光伏结果](docs/results/solar.png) · [查看负荷拟合结果](docs/results/load-fit.png) · [延伸到 LC 滤波器仿真](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/lc-harmonic-filter)
 

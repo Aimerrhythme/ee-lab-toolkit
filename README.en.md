@@ -6,13 +6,13 @@
 
 ## Start in your browser
 
-Select a notebook and choose **Runtime → Run all**. Google Colab may ask you to sign in. Each notebook includes the samples and Python code. It works without Git or a separate data download. See the [reference implementations and CSVs](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/467e163b30ca32f9babcaaa27d6f5ebbc90865d3). You can also open the saved output on GitHub without executing code.
+**Try now** opens an interactive experiment without an account. Adjust the settings and download a notebook with your choices. To run the original Python code online, select **Colab** and choose **Runtime → Run all**. Google Colab may ask you to sign in. Each notebook includes the samples and Python code. It works without Git or a separate data download. See the [reference implementations and CSVs](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/467e163b30ca32f9babcaaa27d6f5ebbc90865d3). You can also open the saved output on GitHub without executing code.
 
 | Lab | Experiment | Run | Preview |
 | --- | --- | --- | --- |
-| 01 | Measure current distortion, then remove one harmonic mathematically | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](notebooks/01-harmonics.ipynb) |
-| 02 | Estimate the energy lost to clouds over a day | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](notebooks/02-solar.ipynb) |
-| 03 | Compare a polynomial and a small neural network at the evening peak | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](notebooks/03-load-fit.ipynb) |
+| 01 | Measure current distortion, then remove one harmonic mathematically | [Try now](https://aimerrhythme.github.io/Yiding.github.io/labs/#harmonics) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](notebooks/01-harmonics.ipynb) |
+| 02 | Estimate the energy lost to clouds over a day | [Try now](https://aimerrhythme.github.io/Yiding.github.io/labs/#solar) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](notebooks/02-solar.ipynb) |
+| 03 | Compare a polynomial and a small neural network at the evening peak | [Try now](https://aimerrhythme.github.io/Yiding.github.io/labs/#load) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](notebooks/03-load-fit.ipynb) |
 
 ## Run locally
 
