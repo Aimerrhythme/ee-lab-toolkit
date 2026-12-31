@@ -122,7 +122,11 @@ CSV 建议两列（逗号或分号）。时间列可缺，缺了就要给 `fs`�
 | time | 否 | `time_s` `time` `t` `timestamp` |
 | signal | 是 | `signal` `value` `voltage` `current` `waveform` `x` `v` `i`，或除时间以外唯一的一列 |
 
-时间必须严格递增，步长要均匀（最大步长与最小步长之差不超过中位步长的 0.01%）。
+数值时间以秒为单位，必须严格递增，最大步长与最小步长之差不超过中位步长的 0.01%。
+
+两个版本也都支持无时区的 ISO 时间戳，如 `2026-01-01T00:00:00.000156`（小数部分可省略，最多 6 位）。以首个采样点为零时刻。若整段相对时间与等间距网格的最大偏差在 1 微秒内，程序可还原因微秒取整而出现的交替步长。重复、倒序或明显缺失的样本会触发错误。
+
+可直接读取[含谐波的电流样本](https://github.com/Aimerrhythme/ee-open-data-samples/tree/main/datasets/harmonic-waveform)。在工具库根目录运行 `python labs/run_labs.py` 或在 MATLAB 运行 `addpath('labs'); run_labs`。该样本的基波为 50 Hz，统计第 2 至 7 次谐波可得 THD 约 24.72%。下一个问题是[如何抑制占比最大的五次谐波](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/lc-harmonic-filter)。
 
 ## API
 

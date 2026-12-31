@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -14,10 +15,11 @@ matplotlib.use("Agg")
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
 from dc_motor_sim_dataset import dc_motor_sim_dataset, format_summary
-from make_data import main as make_sample
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+make_sample = _generator["main"]
 
 
 def test_steady_state_matches_theory():

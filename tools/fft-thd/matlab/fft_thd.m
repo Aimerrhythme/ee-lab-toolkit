@@ -253,6 +253,12 @@ function [time, samples] = read_waveform_csv(csvPath)
     catch
         opts = detectImportOptions(csvPath, 'VariableNamingRule', 'preserve');
     end
+    % Keep fractional seconds intact even when readtable infers datetime.
+    for j = 1:numel(opts.VariableNames)
+        if any(strcmp(norm_key(opts.VariableNames{j}), {'times','time','timestamp','t'}))
+            opts = setvartype(opts, j, 'string');
+        end
+    end
     tableData = readtable(csvPath, opts);
     if height(tableData) == 0
         error('fft_thd:EmptyCsv', 'CSV has no data rows: %s', csvPath);
@@ -286,7 +292,45 @@ function [time, samples] = read_waveform_csv(csvPath)
     if timeIdx == 0
         time = [];
     else
-        time = as_signal('time', column_as_double(tableData, timeIdx, 'time'));
+        rawTime = strtrim(string(tableData{:, timeIdx}));
+        if ~ismissing(rawTime(1)) && ~isempty(regexp(char(rawTime(1)), '^\d{4}-\d{2}-\d{2}[T ]', 'once'))
+            time = as_signal('time', iso_sample_grid(rawTime));
+        else
+            time = as_signal('time', column_as_double(tableData, timeIdx, 'time'));
+        end
+    end
+end
+
+function time = iso_sample_grid(raw)
+    % The 6400 Hz sample has alternating 156 and 157 microsecond steps.
+    % Verify all timestamps before reconstructing the uniform time base.
+    pattern = '^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2}(\.\d{1,6})?$';
+    if any(ismissing(raw)) || any(cellfun(@isempty, regexp(cellstr(raw), pattern, 'once')))
+        error('fft_thd:BadOption', 'Expected local ISO timestamps in the time column');
+    end
+    raw = replace(raw, 'T', ' ');
+    hasFrac = contains(raw, '.');
+    raw(~hasFrac) = raw(~hasFrac) + ".0";
+    whole = extractBefore(raw, '.');
+    dates = datetime(whole, 'InputFormat', 'yyyy-MM-dd HH:mm:ss', 'Format', 'yyyy-MM-dd HH:mm:ss');
+    if any(isnat(dates)) || any(string(dates) ~= whole)
+        error('fft_thd:BadOption', 'Invalid date in the time column');
+    end
+    sub = str2double("0." + extractAfter(raw, '.'));
+    t = seconds(dates - dates(1)) + (sub - sub(1));
+    if any(diff(t) <= 0)
+        error('fft_thd:BadOption', 'time must be strictly increasing');
+    end
+    sample = (0:numel(t)-1).';
+    step = (sample.' * t) / (sample.' * sample);
+    hz = round(1/step);
+    tol = 1.001e-6;
+    if hz > 0 && max(abs(t - sample/hz)) <= tol
+        time = sample/hz;
+    elseif max(abs(t - sample*step)) <= tol
+        time = sample*step;
+    else
+        error('fft_thd:BadOption', 'time step is not uniform; check gaps in the ISO timestamps');
     end
 end
 

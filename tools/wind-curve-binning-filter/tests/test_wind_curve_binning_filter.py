@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import math
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -15,9 +16,11 @@ matplotlib.use("Agg")
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
-from make_data import synthetic_rows, write_csv
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+synthetic_rows = _generator["synthetic_rows"]
+write_csv = _generator["write_csv"]
 from wind_curve_binning_filter import (
     empirical_quantile,
     format_summary,

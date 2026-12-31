@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -14,9 +15,11 @@ matplotlib.use("Agg")
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
-from make_data import synthetic_rows, write_csv
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+synthetic_rows = _generator["synthetic_rows"]
+write_csv = _generator["write_csv"]
 from epf_naive_baselines import (epf_naive_baselines, format_summary, load_prices,
                                  smape_pct)
 

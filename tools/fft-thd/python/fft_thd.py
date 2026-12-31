@@ -26,6 +26,7 @@ import math
 import re
 from collections.abc import Sequence
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 
 import numpy as np
@@ -367,7 +368,7 @@ def _read_waveform_csv(path: Path) -> tuple[np.ndarray | None, np.ndarray]:
         signal_key = numeric[0]
     if time_key == signal_key:
         time_key = None
-    times: list[float] = []
+    times: list[str] = []
     values: list[float] = []
     for index, row in enumerate(rows, start=1):
         raw_value = row.get(signal_key, "")
@@ -378,11 +379,41 @@ def _read_waveform_csv(path: Path) -> tuple[np.ndarray | None, np.ndarray]:
             raw_time = row.get(time_key, "")
             if str(raw_time).strip() == "":
                 raise ValueError(f"time is missing on CSV row {index}")
-            times.append(_finite(f"time row {index}", raw_time))
+            times.append(str(raw_time).strip())
     signal = _as_signal("signal", values)
     if time_key is None:
         return None, signal
-    return _as_signal("time", times), signal
+    if re.match(r"^\d{4}-\d{2}-\d{2}[T ]", times[0]):
+        return _iso_sample_grid(times), signal
+    numeric = [_finite(f"time row {i}", t) for i, t in enumerate(times, 1)]
+    return _as_signal("time", numeric), signal
+
+
+def _iso_sample_grid(times: list[str]) -> np.ndarray:
+    """Recover uniform sample times rounded to microseconds, without filling gaps."""
+    stamps = []
+    for i, value in enumerate(times, 1):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?", value):
+            raise ValueError(f"expected a local ISO timestamp on CSV row {i}")
+        try:
+            stamps.append(datetime.fromisoformat(value))
+        except ValueError as exc:
+            raise ValueError(f"invalid timestamp on CSV row {i}") from exc
+    t = np.array([(s - stamps[0]).total_seconds() for s in stamps])
+    if np.any(np.diff(t) <= 0):
+        raise ValueError("time must be strictly increasing")
+    # A 6.4 kHz clock gives alternating 156/157 us intervals. Test the
+    # *whole* grid against the timestamp precision rather than relaxing the
+    # existing numeric-input uniformity check.
+    sample = np.arange(t.size, dtype=float)
+    step = np.dot(sample, t) / np.dot(sample, sample)
+    hz = round(1.0 / step)
+    tolerance = 1.001e-6  # two rounded endpoints can differ by one microsecond
+    if hz > 0 and np.max(np.abs(t - sample / hz)) <= tolerance:
+        return sample / hz
+    if np.max(np.abs(t - sample * step)) > tolerance:
+        raise ValueError("time step is not uniform; check gaps in the ISO timestamps")
+    return sample * step
 
 
 def _first_present(folded: dict[str, str], aliases: Sequence[str]) -> str | None:

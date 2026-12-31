@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import runpy
 import sys
 import tempfile
 from pathlib import Path
@@ -11,10 +12,12 @@ import pytest
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
 from ett_window_loader import load_and_window, load_ett_csv, split_bounds
-from make_data import synthetic_rows, write_csv
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+synthetic_rows = _generator["synthetic_rows"]
+write_csv = _generator["write_csv"]
 
 CSV = TOOL / "examples" / "data" / "synthetic_ett.csv"
 

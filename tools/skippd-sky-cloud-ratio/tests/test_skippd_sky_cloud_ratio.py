@@ -6,6 +6,7 @@ import importlib.util
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 import pytest
 
 TOOL = Path(__file__).resolve().parents[1]
@@ -94,9 +95,18 @@ def test_generator_is_deterministic(tmp_path):
     md.generate(tmp_path)
     assert (tmp_path / "manifest.csv").read_text(encoding="utf-8") == (DATA / "manifest.csv").read_text(encoding="utf-8")
     assert (tmp_path / "pv_power.csv").read_text(encoding="utf-8") == (DATA / "pv_power.csv").read_text(encoding="utf-8")
-    a = (tmp_path / "images" / "sky_0800.png").read_bytes()
-    b = (DATA / "images" / "sky_0800.png").read_bytes()
-    assert a == b
+    # PNG compression can change with zlib and Pillow. Compare every decoded
+    # pixel with the checked-in images, and compare bytes on a second local run.
+    repeat = tmp_path / "repeat"
+    md.generate(repeat)
+    names = sorted(p.name for p in (DATA / "images").glob("*.png"))
+    assert names and names == sorted(p.name for p in (tmp_path / "images").glob("*.png"))
+    for name in names:
+        actual = tmp_path / "images" / name
+        assert actual.read_bytes() == (repeat / "images" / name).read_bytes()
+        with Image.open(actual) as a, Image.open(DATA / "images" / name) as b:
+            assert a.mode == b.mode
+            np.testing.assert_array_equal(np.asarray(a), np.asarray(b))
 
 
 def test_demo_script_runs():

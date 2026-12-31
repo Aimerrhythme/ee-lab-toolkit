@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -11,9 +12,12 @@ import pytest
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
-from make_data import FS, PULSES, synthetic_signal
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+FS = _generator["FS"]
+PULSES = _generator["PULSES"]
+synthetic_signal = _generator["synthetic_signal"]
 from pd_signal_features import (FEATURE_COLUMNS, analyze_pd_signal, haar_denoise, highpass_fft, read_signal,
                                 write_features_csv)
 

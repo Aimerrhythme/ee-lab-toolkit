@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib.util
 import sys
 from pathlib import Path
 
@@ -12,7 +13,6 @@ import numpy as np
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
 from el_image_loader_aug import OPS, apply_op, el_image_loader_aug  # noqa: E402
 
@@ -50,7 +50,11 @@ def test_deterministic_and_seed():
 
 
 def test_regenerate_matches(tmp_path, monkeypatch):
-    import make_synthetic
+    spec = importlib.util.spec_from_file_location(
+        "el_image_make_synthetic", TOOL / "examples" / "make_synthetic.py"
+    )
+    make_synthetic = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(make_synthetic)
 
     monkeypatch.setattr(make_synthetic, "__file__", str(tmp_path / "x" / "make_synthetic.py"))
     (tmp_path / "x").mkdir()

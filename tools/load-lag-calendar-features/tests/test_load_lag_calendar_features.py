@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import runpy
 import subprocess
 import sys
 from datetime import date, datetime, timedelta
@@ -15,7 +16,6 @@ matplotlib.use("Agg")
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
 from load_lag_calendar_features import (  # noqa: E402
     builtin_calendar,
@@ -24,7 +24,10 @@ from load_lag_calendar_features import (  # noqa: E402
     load_lag_calendar_features,
     load_series,
 )
-from make_data import synthetic_rows, write_csv  # noqa: E402
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+synthetic_rows = _generator["synthetic_rows"]
+write_csv = _generator["write_csv"]
 
 DATA = TOOL / "examples" / "data" / "synthetic_load_hourly.csv"
 DEMO_SUMMARY = "\n".join([

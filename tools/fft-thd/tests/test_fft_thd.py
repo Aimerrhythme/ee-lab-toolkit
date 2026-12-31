@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from datetime import datetime, timedelta
 import math
 import subprocess
 import sys
@@ -250,3 +251,22 @@ def test_run_demo_script() -> None:
     assert png.is_file()
     assert png.stat().st_size > 1000
     assert "frequency_hz" in out_csv.read_text(encoding="utf-8")
+
+
+def test_iso_csv_across_midnight_and_microsecond_rounding(tmp_path):
+    start = datetime(2026, 1, 1, 23, 59, 59, 980000)
+    time, values = synthesize(1280, fs=6400)
+    path = tmp_path / "wave.csv"
+    rows = [f"{(start + timedelta(seconds=t)).isoformat()},{v}" for t, v in zip(time, values)]
+    path.write_text("timestamp,i_a\n" + "\n".join(rows))
+    actual = fft_thd(path, f0=50, n_harmonics=7)
+    expected = fft_thd(values, fs=6400, f0=50, n_harmonics=7)
+    assert actual.fs == pytest.approx(6400, abs=1e-7)
+    assert actual.thd_percent == pytest.approx(expected.thd_percent, abs=1e-8)
+    np.testing.assert_allclose(actual.time, time, atol=1e-12)
+    for change, msg in [(rows[:23] + rows[24:], "not uniform"),
+                        (rows[:23] + rows[22:], "strictly increasing"),
+                        (rows[:23] + ["0.0,1"] + rows[24:], "ISO timestamp")]:
+        path.write_text("timestamp,i_a\n" + "\n".join(change))
+        with pytest.raises(ValueError, match=msg):
+            fft_thd(path, f0=50, n_harmonics=7)

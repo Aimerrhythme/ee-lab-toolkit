@@ -27,3 +27,5 @@ large_data/
 
 # Generated tool demo figures
 tools/*/examples/output/
+labs/output/
+.ipynb_checkpoints/

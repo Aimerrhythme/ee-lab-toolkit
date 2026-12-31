@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -14,9 +15,11 @@ matplotlib.use("Agg")
 
 TOOL = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOL / "python"))
-sys.path.insert(0, str(TOOL / "examples"))
 
-from make_data import synthetic_signal, write_csv
+
+_generator = runpy.run_path(str(TOOL / "examples" / "make_data.py"))
+synthetic_signal = _generator["synthetic_signal"]
+write_csv = _generator["write_csv"]
 from bearing_envelope_spectrum import (bandpass_fft, bearing_envelope_spectrum,
                                        bearing_fault_freqs, hilbert_envelope)
 
