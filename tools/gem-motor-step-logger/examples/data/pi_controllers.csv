@@ -1,0 +1,4 @@
+name,kp,ki
+slow_pi,0.04,0.25
+baseline_pi,0.12,1.00
+aggressive_pi,0.40,8.00

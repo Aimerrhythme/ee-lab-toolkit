@@ -154,6 +154,7 @@ run_labs('../ee-open-data-samples/datasets')
 | [battery-dqv-feature-extract](./tools/battery-dqv-feature-extract/) | done | 锂电池前 100 周 ΔQ(V) 曲线与方差特征提取器：把每只电池第 10 周与第 100 周的放电容量曲线插值到统一电压网格，计算 ΔQ(V) = Q100(V) − Q10(V) 及其方差、最小值、均值、偏度与峰度，并画按寿命着色的 ΔQ(V) 曲线和特征对循环寿命的对数散点与线性拟合，复现早期寿命预测的第一步 (early-cycle ΔQ(V) curves and variance features for lithium-ion cycle life) |
 | [lv-voltage-corr-phase-cluster](./tools/lv-voltage-corr-phase-cluster/) | done | 智能电表电压相关性矩阵与相位聚类演示：读取低压台区用户电压宽表，对一阶差分序列计算皮尔逊相关矩阵，以 1−r 为距离做平均连接层次聚类分成 A/B/C 三相，结合档案相位表枚举簇到相别的最优一一映射，输出相序识别准确率与误判用户列表，并画按簇着色的电压曲线、相关性热力图和簇内平均相关柱状图 (smart-meter voltage correlation matrix and phase clustering) |
 | [skippd-sky-cloud-ratio](./tools/skippd-sky-cloud-ratio/) | done | 天空图像云量红蓝比与光伏爬坡特征提取：读取天空图像清单与同时刻光伏功率，按像素红蓝比 RBR = R/max(B,1) 判定云像素并排除饱和太阳圆盘，得到瞬时云量占比，再计算 5/15 分钟向前爬坡率，输出云量与功率、云量与爬坡、5 分钟云量变化与 15 分钟爬坡的相关，并画天空样例、双轴曲线和散点 (sky-image red-blue ratio cloud fraction and PV ramp features) |
+| [gem-motor-step-logger](./tools/gem-motor-step-logger/) | done | 电机仿真环境阶跃响应与转速控制基线采集：在线性直流电机上跑三组 PI 转速环，按共享日程做 100 rad/s 上升阶跃、负载扰动和 60 rad/s 下降阶跃，记录电流、转速与电压，并按分段给出超调、上升时间、调节时间、稳态误差和 IAE，作为后续学习型控制器的对照基线 (PI speed-step baselines on a DC motor) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

@@ -203,7 +203,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：读取 SKIPP'D 公开光伏天空图像与功率样本，用像素红蓝比（RBR）估算瞬时云量占比，并与 5–15 min 后的光伏功率爬坡率画散点对照，让学生直观体会「图像视觉特征如何服务光伏超短期预测」。
   - 参考：https://github.com/yuhao-nie/Stanford-solar-forecasting-dataset
 
-- [todo] gem-motor-step-logger | 电机仿真环境阶跃响应与转速控制基线采集 | 电机控制, 仿真数据, PID, 强化学习
+- [done] gem-motor-step-logger | 电机仿真环境阶跃响应与转速控制基线采集 | 电机控制, 仿真数据, PID, 强化学习
   - 课堂角度：基于开源 Gym Electric Motor（GEM）搭建直流/永磁电机转速阶跃仿真，先跑经典 PI 控制记录电流、转速与超调/调节时间 CSV，作为后续强化学习或神经网络控制器的统一评测基线与数据集。
   - 参考：https://github.com/upb-lea/gym-electric-motor
 
