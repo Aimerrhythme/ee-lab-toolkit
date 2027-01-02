@@ -155,6 +155,7 @@ run_labs('../ee-open-data-samples/datasets')
 | [lv-voltage-corr-phase-cluster](./tools/lv-voltage-corr-phase-cluster/) | done | 智能电表电压相关性矩阵与相位聚类演示：读取低压台区用户电压宽表，对一阶差分序列计算皮尔逊相关矩阵，以 1−r 为距离做平均连接层次聚类分成 A/B/C 三相，结合档案相位表枚举簇到相别的最优一一映射，输出相序识别准确率与误判用户列表，并画按簇着色的电压曲线、相关性热力图和簇内平均相关柱状图 (smart-meter voltage correlation matrix and phase clustering) |
 | [skippd-sky-cloud-ratio](./tools/skippd-sky-cloud-ratio/) | done | 天空图像云量红蓝比与光伏爬坡特征提取：读取天空图像清单与同时刻光伏功率，按像素红蓝比 RBR = R/max(B,1) 判定云像素并排除饱和太阳圆盘，得到瞬时云量占比，再计算 5/15 分钟向前爬坡率，输出云量与功率、云量与爬坡、5 分钟云量变化与 15 分钟爬坡的相关，并画天空样例、双轴曲线和散点 (sky-image red-blue ratio cloud fraction and PV ramp features) |
 | [gem-motor-step-logger](./tools/gem-motor-step-logger/) | done | 电机仿真环境阶跃响应与转速控制基线采集：在线性直流电机上跑三组 PI 转速环，按共享日程做 100 rad/s 上升阶跃、负载扰动和 60 rad/s 下降阶跃，记录电流、转速与电压，并按分段给出超调、上升时间、调节时间、稳态误差和 IAE，作为后续学习型控制器的对照基线 (PI speed-step baselines on a DC motor) |
+| [opsd-duck-curve-ramp](./tools/opsd-duck-curve-ramp/) | done | 区域电网净负荷「鸭子曲线」与爬坡率统计工具：读取 OPSD 风格的逐时负荷、光伏、风电 CSV，计算净负荷 = 负荷 − 光伏 − 风电，按冬春夏秋求 24 小时平均净负荷曲线，并逐日统计午间谷值、傍晚峰值、鸭肚落差和傍晚窗口内 1 h / 3 h 最大爬坡，输出逐日与季节汇总 CSV 和曲线/爬坡图，帮学生在负荷预测前看懂高比例风光下的调峰压力 (seasonal net-load duck curves and evening ramp statistics) |
 
 更多主题见 [`themes.md`](./themes.md)。完成后继续追加本表。
 

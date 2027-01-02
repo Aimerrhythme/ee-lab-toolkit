@@ -207,7 +207,7 @@ Format: `- [status] slug | Chinese title | keywords`
   - 课堂角度：基于开源 Gym Electric Motor（GEM）搭建直流/永磁电机转速阶跃仿真，先跑经典 PI 控制记录电流、转速与超调/调节时间 CSV，作为后续强化学习或神经网络控制器的统一评测基线与数据集。
   - 参考：https://github.com/upb-lea/gym-electric-motor
 
-- [todo] opsd-duck-curve-ramp | 区域电网净负荷「鸭子曲线」与爬坡率统计工具 | 净负荷, 鸭子曲线, 风光消纳, EDA
+- [done] opsd-duck-curve-ramp | 区域电网净负荷「鸭子曲线」与爬坡率统计工具 | 净负荷, 鸭子曲线, 风光消纳, EDA
   - 课堂角度：读取 Open Power System Data（OPSD）公开负荷与风光出力时序，按季节绘制日净负荷曲线并统计傍晚最大爬坡率，帮专科/专升本学生在做负荷预测前先看懂高比例新能源下的调峰压力。
   - 参考：https://github.com/Open-Power-System-Data/time_series
 
