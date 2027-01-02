@@ -222,3 +222,25 @@ Format: `- [status] slug | Chinese title | keywords`
 - [todo] grid2op-line-overload-eval | 电网拓扑调度基线与线路过载率评测脚本 | 电网调度, N-1, 线路过载, 强化学习
   - 课堂角度：对应教辅短文 `grid2op-rl-intro`，在 Grid2Op 轻量教学场景下运行「不做动作（do-nothing）」与简单过载重连规则基线，输出各步最大线路负载率曲线与存活步数统计，帮学生理解强化学习电网调度的评估指标。
   - 参考：https://github.com/rte-france/Grid2Op
+
+## 2027-01-01 补货（电气×ML 课堂实验数据准备/基线/评估工具）
+
+- [todo] sdwpf-turbine-loader | SDWPF 风机 SCADA 数据清洗与滑窗样本切分器 | 风电, 数据清洗, 滑动窗口, 功率预测
+  - 课堂角度：读取 KDD Cup 2022 SDWPF 风机数据，按官方规则标记并剔除异常/缺测记录（如风速很高但功率为零），再按单台风机切分「过去 N 步 → 未来 M 步」训练样本，输出 NumPy/CSV，供短文 `sdwpf-wind-gru` 直接使用。
+  - 参考：https://arxiv.org/abs/2208.04360 · https://github.com/PaddlePaddle/PaddleSpatial/tree/main/apps/wpf_baseline_gru
+
+- [todo] grid-stability-eda-baseline | 四节点电网稳定性数据探索与分类基线脚本 | 电网稳定, EDA, 逻辑回归, 决策树
+  - 课堂角度：加载 UCI 电网稳定性仿真数据，画 τ、p、g 各特征的稳定/失稳分布对比图，跑逻辑回归与决策树基线并输出混淆矩阵和特征重要性条形图，10 分钟内给学生一个完整的分类实验闭环。
+  - 参考：https://archive.ics.uci.edu/dataset/471/electrical+grid+stability+simulated+data
+
+- [todo] vanilla-load-feature-builder | 负荷预测 Vanilla 基准特征构造器（温度多项式 × 日历交互） | 负荷预测, 特征工程, 多元线性回归, 温度
+  - 课堂角度：输入逐时负荷与温度 CSV，自动生成趋势项、月/星期/小时哑变量以及温度 1–3 次项与日历的交互项，拟合多元线性回归并输出 MAPE，作为短文 `gefcom-load-temperature-mlr` 的可复用基线工具。
+  - 参考：https://doi.org/10.1016/j.ijforecast.2016.02.001
+
+- [todo] pandapower-n1-screening | pandapower N-1 开断扫描与线路越限统计表 | N-1, 安全分析, pandapower, 潮流计算
+  - 课堂角度：在 IEEE 14/30 节点算例上逐条断开线路运行潮流，导出每种开断下的最大线路负载率、最低节点电压与是否越限的汇总表，既可当《电力系统分析》N-1 校验演示，也可作为 ML 安全评估分类的数据来源。
+  - 参考：https://github.com/e2nIEE/pandapower · https://pandapower.readthedocs.io/en/latest/
+
+- [todo] pvlib-inverter-efficiency-curve | 光伏逆变器效率曲线（Sandia 模型）绘制与对比工具 | 光伏, 逆变器, 效率曲线, pvlib
+  - 课堂角度：调用 pvlib 自带的 Sandia 逆变器参数库，绘制不同直流电压下「输入功率—效率」曲线，并对比轻载与满载效率差异，帮学生理解光伏系统交流侧出力建模，也为光伏功率预测中的「物理+ML 混合」提供逆变器环节。
+  - 参考：https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.inverter.sandia.html
